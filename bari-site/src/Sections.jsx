@@ -308,7 +308,7 @@ export function Contact() {
           <div className="foot-word"><Wordmark size={220} color={INK} dot="#FF5FA8" /></div>
           <div className="foot-row">
             <span>By women, for women.</span>
-            <span>© 2026 Bari Studio</span>
+            <span>© 2026 Bari Studio · <a href="/privacy">Privacy Policy</a></span>
             <span>@hellobaristudio</span>
           </div>
         </footer>
