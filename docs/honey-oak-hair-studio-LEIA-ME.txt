@@ -1,0 +1,29 @@
+HONEY & OAK HAIR STUDIO · site conceito da Bari Studio
+
+COMO ABRIR
+1. Descompacte a pasta inteira.
+2. Abra o arquivo index.html no navegador.
+3. Não renomeie a pasta "images" nem os arquivos dentro dela.
+4. As fontes (Fraunces e Manrope) vêm do Google Fonts, então a página
+   precisa de internet para aparecer com as fontes certas.
+
+PARA PUBLICAR
+Suba a pasta inteira (index.html + images) em qualquer hospedagem
+estática: Netlify, Vercel, GitHub Pages ou a hospedagem da Bari.
+
+O QUE É DEMONSTRAÇÃO
+- O agendamento é uma simulação: nenhum horário real é marcado.
+  Num site de cliente, os botões "Book" levam ao sistema de agendamento
+  dela (Vagaro, GlossGenius, Square, Booksy etc.).
+- Telefone, e-mails e Instagram são fictícios.
+- O negócio, a equipe e as avaliações são fictícios (avaliações marcadas
+  como "Sample reviews").
+
+ANIMAÇÕES
+Quem ativa "reduzir movimento" no celular ou computador vê a versão
+parada, com todo o conteúdo.
+
+FOTOS
+Unsplash e Pexels, uso gratuito pelas licenças dos sites.
+As pessoas nas fotos são modelos de banco de imagem, não a equipe real.
+Se virar site de cliente, troque pelas fotos da equipe e do trabalho dela.

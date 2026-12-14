@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wild Fern Florals · Same-day flowers in Seminole Heights, Tampa</title>
+<meta name="claude:search" content="A one-page concept website for a fictional neighborhood flower shop in Tampa, made as a portfolio sample by a design studio. Cut-out flowers float over a soft gray page with giant italic type; visitors switch arrangement sizes to watch the flower grow and the price change, place a sample order with a ZIP check, and read about the florist, delivery, hours and FAQ. Modern floral landing page with glass cards.">
+<meta name="description" content="Hand-tied bouquets, vase arrangements and weekly flowers from a small studio in Seminole Heights. Order by 2pm for same-day delivery across Tampa.">
+<meta name="theme-color" content="#ECEAE6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Homemade+Apple&display=swap" rel="stylesheet">
+<!-- Photos: Unsplash (unsplash.com/license), flowers cut out by Bari Studio. Swap for the client's own photos before launch. -->
+<style>
+/* VOICE: modern, delicate, confident; short lines a real florist would write.
+   IDEA: a still life on a gallery wall: cut-out blooms float over soft gray, giant italic words behind them.
+   PICTURE: real flowers, background removed, layered with parallax; glass labels over the stems.
+   COLOUR and TYPE: warm gray #ECEAE6, white panels, near-black ink, deep fern and coral as sparks. Inter Tight + Instrument Serif italic.
+   LAYOUT: rounded white panels on gray, floating header, huge type breaking the grid; mobile first with sticky order bar. */
+:root{--bg:#ECEAE6;--white:#FFFFFF;--ink:#141614;--fern:#24402F;--sage:#DDE3D8;--peach:#F4DED2;--blush:#F6E3E6;--coral:#E0674A;--muted:#5E625E;--line:rgba(20,22,20,.12);--serif:"Instrument Serif","Times New Roman",serif;--sans:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;--ease:cubic-bezier(.22,.7,.18,1);--r:28px;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.55 var(--sans);overflow-x:clip;padding-bottom:88px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:500;line-height:1.02;letter-spacing:-.035em;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6.6vw,76px)}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
+p{margin:0 0 1em;text-wrap:pretty}a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1320px,100%);margin-inline:auto;padding-inline:clamp(16px,3.5vw,40px)}
+.band{padding-block:clamp(72px,10vw,140px)}
+.panel-w{background:var(--white);border-radius:var(--r)}
+.sub{color:var(--muted);max-width:42ch}
+.btn{--b:var(--ink);--f:#fff;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1px solid var(--b);background:var(--b);color:var(--f);font:500 15px/1 var(--sans);letter-spacing:-.01em;text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .4s var(--ease),background .3s,color .3s,box-shadow .4s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -14px rgba(20,22,20,.55)}
+.btn:active{transform:scale(.98)}
+.btn .ar{width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;transition:transform .4s var(--ease)}
+.btn:hover .ar{transform:rotate(-45deg)}
+.btn.ghost{background:transparent;color:var(--b)}.btn.ghost:hover{background:var(--b);color:var(--f)}
+.btn.w{--b:#fff;--f:var(--ink)}
+:focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:6px}
+.btn:focus-visible{border-radius:999px;outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.fl{position:absolute;pointer-events:none;user-select:none;filter:drop-shadow(0 18px 22px rgba(20,22,20,.14));will-change:transform}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in,.no-js .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body class="no-js">
+
+<style>
+.honest{font:400 12.5px/1.4 var(--sans);color:var(--muted);text-align:center;padding:9px 16px 0}
+.honest a{color:var(--ink);text-underline-offset:3px}
+.hd{position:sticky;top:10px;z-index:40;margin-top:10px}
+.hd .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:8px 8px 8px 20px;background:rgba(255,255,255,.82);backdrop-filter:blur(16px) saturate(1.3);border-radius:18px;box-shadow:0 1px 0 rgba(20,22,20,.04),0 10px 30px -18px rgba(20,22,20,.25)}
+.logo{display:flex;align-items:baseline;gap:6px;text-decoration:none;font:600 16px/1 var(--sans);letter-spacing:-.02em}
+.logo i{font:italic 400 20px/1 var(--serif);letter-spacing:0}
+.loc{display:none;align-items:center;gap:8px;font-size:13.5px;color:var(--muted)}
+.nav{display:none;gap:28px;list-style:none;margin:0;padding:0}
+.nav a{font-size:14.5px;text-decoration:none;color:var(--muted);padding:8px 0;transition:color .25s}
+.nav a:hover{color:var(--ink)}
+.hd .btn{display:none;min-height:44px;padding:0 20px;font-size:14px}
+.menu{min-height:44px;padding:0 16px;border:0;border-radius:12px;background:var(--bg);color:var(--ink);font:500 14.5px var(--sans);cursor:pointer;display:flex;align-items:center;gap:10px}
+.menu i{display:block;width:16px;height:7px;border-block:1.5px solid currentColor;transition:.35s var(--ease)}
+.menu[aria-expanded=true] i{height:0;border-bottom:0;transform:rotate(45deg)}
+.drawer{position:fixed;left:10px;right:10px;top:84px;z-index:39;background:#fff;border-radius:22px;padding:18px 22px 22px;box-shadow:0 30px 60px -30px rgba(20,22,20,.4);opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .35s,transform .45s var(--ease),visibility 0s .45s}
+.drawer.open{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .45s var(--ease)}
+.drawer a{display:block;font:500 28px/1.25 var(--sans);letter-spacing:-.03em;text-decoration:none;padding:8px 0;border-bottom:1px solid var(--line)}
+.drawer a:hover{font-family:var(--serif);font-style:italic;font-weight:400}
+.drawer p{margin:16px 0 0;color:var(--muted);font-size:14px}
+@media(min-width:1000px){.loc{display:flex}.nav{display:flex}.hd .btn{display:inline-flex}.menu,.drawer{display:none}}
+</style>
+<div class="honest" role="note">Concept project by <a href="https://baristudiodesign.com">Bari Studio</a> — this business is fictional</div>
+<header class="hd" id="top">
+  <div class="wrap"><div class="bar">
+    <a class="logo" href="#top" aria-label="Wild Fern Florals, back to top">Wild Fern <i>florals</i></a>
+    <span class="loc"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>1207 E Fernleaf St, Seminole Heights</span>
+    <nav aria-label="Main"><ul class="nav"><li><a href="#shop">Shop</a></li><li><a href="#weddings">Weddings</a></li><li><a href="#about">About</a></li><li><a href="#visit">Visit</a></li></ul></nav>
+    <a class="btn" href="#shop" data-open>Order flowers</a>
+    <button class="menu" aria-expanded="false" aria-controls="drawer">Menu <i aria-hidden="true"></i></button>
+  </div></div>
+</header>
+<div class="drawer" id="drawer" aria-label="Menu">
+  <a href="#shop">Shop</a><a href="#weddings">Weddings</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#visit">Visit</a>
+  <p>Order by 2pm for same-day delivery · (555) 555-0123</p>
+</div>
+
+<main>
+<!-- HERO -->
+<style>
+.hero{position:relative;overflow:hidden;padding:24px 0 40px}
+.ticker{position:relative;z-index:3;display:flex;align-items:center;gap:14px;margin:14px 0 0;background:#fff;border-radius:999px;padding:6px 6px 6px 16px;overflow:hidden}
+.ticker b{flex:none;font-size:13px;font-weight:600;display:flex;align-items:center;gap:8px}
+.ticker b i{width:8px;height:8px;border-radius:50%;background:#7BC47F;box-shadow:0 0 0 4px rgba(123,196,127,.22)}
+.ticker .mask{flex:1;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.ticker .track{display:inline-flex;gap:28px;white-space:nowrap;padding-right:28px;animation:marq 38s linear infinite;font-size:14px;color:var(--muted)}
+.ticker .track span::before{content:"✿";margin-right:10px;color:var(--coral);font-size:11px}
+.ticker:hover .track{animation-play-state:paused}
+.ticker .when{flex:none;font-size:12.5px;background:var(--bg);border-radius:999px;padding:7px 12px;display:none}
+@media(min-width:700px){.ticker .when{display:block}}
+@keyframes marq{to{transform:translateX(-50%)}}
+.hero .wrap.tickwrap{display:block;min-height:0}
+.bigwhite{position:absolute;right:-4%;bottom:-8%;width:min(62vw,820px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(255,255,255,.6) 45%,transparent 70%);z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid}
+.hero .copy{padding-top:8px}
+.hero h1{font-size:clamp(46px,11vw,92px);line-height:.98;letter-spacing:-.045em}
+.hero h1 .it{font-size:1.08em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:block;animation:rise 1.1s var(--ease) both}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.1s}
+@keyframes rise{from{transform:translateY(105%)}}
+.hero .lead{color:var(--muted);max-width:38ch;margin:22px 0 28px;font-size:17px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cut-note{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:14px;color:var(--muted)}
+.cut-note i{width:8px;height:8px;border-radius:50%;background:#7BC47F;box-shadow:0 0 0 4px rgba(123,196,127,.22);flex:none}
+.field{position:relative;width:min(84%,420px);aspect-ratio:1;margin:10px auto -10px}
+.field .fl{position:absolute;width:var(--w);left:var(--l);bottom:var(--b);transform-origin:var(--ox) 100%;transform:rotate(var(--a));filter:drop-shadow(0 8px 10px rgba(20,22,20,.14));animation:place 1.1s var(--ease) calc(.5s + var(--i)*.14s) both,sway 6s ease-in-out calc(1.8s + var(--i)*.3s) infinite alternate}
+.field .jar{position:absolute;width:62%;left:19%;bottom:4%;filter:drop-shadow(0 10px 12px rgba(20,22,20,.12));animation:place 1s var(--ease) .2s both}
+.field .jar.front{clip-path:inset(61.5% 0 0 0);filter:none}
+.field .shadow{position:absolute;left:34%;width:32%;bottom:1.2%;height:5%;border-radius:50%;background:radial-gradient(closest-side,rgba(40,32,26,.38),rgba(40,32,26,.1) 65%,transparent);filter:blur(2px)}
+@keyframes sway{from{rotate:-1.6deg}to{rotate:1.8deg}}
+@keyframes place{from{opacity:0;translate:0 -46px}}
+@media(min-width:1000px){
+ .hero{padding-bottom:70px}
+ .hero .wrap{grid-template-columns:1fr 1fr;min-height:760px;align-items:start}
+ .hero .copy{grid-column:2;padding-top:150px;max-width:560px}
+ .field{position:absolute;left:-2%;top:10px;width:min(58%,760px);margin:0}
+}
+</style>
+<section class="hero" aria-labelledby="h-hero">
+  <div class="bigwhite" aria-hidden="true"></div>
+  <div class="wrap tickwrap"><div class="ticker" aria-label="Fresh from the market today"><b><i aria-hidden="true"></i>Today from the market</b><div class="mask"><div class="track" id="track"></div></div><span class="when" data-today>Picked up Sunday 6am</span></div></div>
+  <div class="wrap">
+    <div class="field" aria-hidden="true">
+      <span class="shadow"></span>
+      <img class="fl" src="images/dahlia.webp" alt="" style="--w:21%;--l:38.98%;--b:55.0%;--a:-28deg;--ox:52.5%;--i:0">
+      <img class="fl" src="images/yellow.webp" alt="" style="--w:16%;--l:34.29%;--b:54.0%;--a:-38deg;--ox:98.2%;--i:1">
+      <img class="fl" src="images/gerbera.webp" alt="" style="--w:21%;--l:39.48%;--b:58.0%;--a:18deg;--ox:50.1%;--i:2">
+      <img class="jar" src="images/jar.webp" alt="">
+      <img class="fl" src="images/poppy.webp" alt="" style="--w:24%;--l:39.32%;--b:27.0%;--a:-30deg;--ox:44.5%;--i:3">
+      <img class="fl" src="images/rose.webp" alt="" style="--w:27%;--l:41.63%;--b:27.0%;--a:10deg;--ox:31.0%;--i:4">
+      <img class="jar front" src="images/jar.webp" alt="">
+    </div>
+    <div class="copy">
+      <h1 id="h-hero"><span class="ln"><span>Flowers that say</span></span><span class="ln"><span>it <span class="it">for you</span></span></span></h1>
+      <p class="lead">Fresh, hand-tied bouquets from a small studio in Seminole Heights, delivered across Tampa the same day you order.</p>
+      <div class="ctas">
+        <a class="btn" href="#shop" data-open>Order flowers <span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+        <a class="btn ghost" href="#weddings">Weddings</a>
+      </div>
+      <p class="cut-note"><i aria-hidden="true"></i><span data-cutoff-short>Order by 2pm for same-day delivery</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- CUTOFF -->
+<style>
+.cut{margin:0 0 16px}
+.cut .inner{background:var(--ink);color:#fff;border-radius:var(--r);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding:22px clamp(22px,4vw,40px)}
+.cut p{margin:0;font-size:clamp(20px,2.6vw,28px);font-weight:500;letter-spacing:-.03em}
+.cut p .it{color:var(--peach);font-size:1.12em}
+.clock{display:flex;align-items:center;gap:14px;font-size:13.5px;color:rgba(255,255,255,.65);flex-wrap:wrap}
+.clock b{font:500 clamp(22px,2.6vw,28px)/1 var(--sans);color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.02em;background:rgba(255,255,255,.1);padding:10px 16px;border-radius:999px;white-space:nowrap}
+</style>
+
+
+<!-- SHOP (signature) -->
+<style>
+.head{display:grid;gap:18px;margin-bottom:clamp(36px,5vw,64px)}
+@media(min-width:1000px){.head{grid-template-columns:1.3fr 1fr;align-items:end}}
+.grid{display:grid;gap:16px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--white);border-radius:var(--r);padding:10px;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -36px rgba(20,22,20,.5)}
+.tile{position:relative;aspect-ratio:1/1;border-radius:20px;background:var(--peach);overflow:hidden;display:grid;place-items:end center}
+.card:nth-child(2) .tile{background:var(--sage)}.card:nth-child(3) .tile{background:var(--blush)}
+.tile .word{position:absolute;inset:auto 0 46% 0;text-align:center;font:italic 400 clamp(80px,9vw,130px)/1 var(--serif);color:rgba(255,255,255,.75);letter-spacing:-.03em;white-space:nowrap}
+.tile img{position:relative;width:72%;height:88%;object-fit:contain;object-position:50% 100%;transform-origin:50% 100%;transition:transform .8s var(--ease);filter:drop-shadow(0 20px 22px rgba(20,22,20,.18));margin-bottom:6%}
+.card[data-size=s] .tile img{transform:scale(.7) rotate(-5deg)}
+.card[data-size=m] .tile img{transform:scale(.85) rotate(0)}
+.card[data-size=l] .tile img{transform:scale(1) rotate(3deg)}
+.card:hover .tile img{animation:nod 1.6s var(--ease)}
+@keyframes nod{40%{rotate:-3deg}70%{rotate:2deg}}
+.tag{position:absolute;left:12px;top:12px;font:500 12px var(--sans);background:rgba(255,255,255,.85);padding:7px 11px;border-radius:999px}
+.card .bd{padding:18px 12px 12px;display:flex;flex-direction:column;gap:12px;flex:1}
+.card h3{font-size:28px}
+.card h3 .it{font-size:1.12em}
+.card .d{color:var(--muted);font-size:15px;margin:0}
+.sizes{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border-radius:16px;padding:4px;position:relative}
+.sizes::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/3);border-radius:12px;background:#fff;box-shadow:0 4px 12px -6px rgba(20,22,20,.3);transition:transform .5s var(--ease)}
+.card[data-size=m] .sizes::before{transform:translateX(100%)}.card[data-size=l] .sizes::before{transform:translateX(200%)}
+.sizes button{position:relative;z-index:1;min-height:52px;border:0;background:none;cursor:pointer;font:500 14px var(--sans);color:var(--muted);border-radius:12px;transition:color .3s;line-height:1.2}
+.sizes button small{display:block;font-weight:400;font-size:11.5px}
+.sizes button[aria-pressed=true]{color:var(--ink)}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:6px}
+.price{margin:0;font:500 40px/1 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price small{font-size:14px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:3px}
+.buy .btn{min-height:48px;padding:0 22px}
+.feat{grid-column:1/-1;display:grid;background:var(--fern);color:#fff;border-radius:var(--r);overflow:hidden}
+.feat .ph{min-height:280px;margin:0}
+.feat .ph img{width:100%;height:100%;object-fit:cover}
+.feat .in{padding:clamp(28px,5vw,60px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:16px}
+.feat h3{font-size:clamp(36px,4.6vw,56px)}
+.feat h3 .it{color:var(--peach)}
+.feat p{color:rgba(255,255,255,.75);max-width:44ch;margin:0}
+@media(min-width:900px){.feat{grid-template-columns:1.1fr 1fr}.feat .ph{min-height:360px;order:2}}
+.sdsteps{list-style:none;margin:clamp(24px,4vw,40px) 0 0;padding:0;display:grid;gap:4px}
+@media(min-width:900px){.sdsteps{grid-template-columns:repeat(3,1fr);gap:24px}}
+.sdsteps li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-top:1px solid var(--line)}
+.sdsteps span{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:italic 400 19px var(--serif)}
+.sdsteps p{margin:0;font-size:15.5px;color:var(--muted)}
+.sdsteps b{display:block;font-weight:500;font-size:18px;color:var(--ink);letter-spacing:-.02em;margin-bottom:2px}
+</style>
+<section class="band" id="shop" aria-labelledby="h-shop">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 id="h-shop">This week's <span class="it">flowers</span></h2>
+      <p class="sub">Pick a size and watch it grow. Every piece is made the morning it goes out, and every card is written by hand by Elena. Delivery anywhere in Tampa is $15.</p>
+    </div>
+    <div class="cut rv" aria-label="Same-day delivery cutoff"><div class="inner">
+    <p>Order by <span class="it">2pm</span>, it's on their doorstep tonight.</p>
+    <div class="clock" aria-live="polite"><span data-cutoff-label>Time left for same-day</span><b data-cutoff-time>—</b></div>
+  </div></div>
+    <div class="grid" id="cards"></div>
+    <ol class="sdsteps rv" aria-label="How same-day delivery works"><li><span>1</span><p><b>Choose your flowers</b>A style and a size, or just a color mood.</p></li><li><span>2</span><p><b>Order by 2pm</b>Monday to Saturday, with your card message.</p></li><li><span>3</span><p><b>We bring it over</b>Between 3 and 7pm, with a photo at the door.</p></li></ol>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<style>
+.about .inner{display:grid;gap:12px}
+.about .ph{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.about .ph img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.about .txt{padding:clamp(28px,5vw,60px);display:flex;flex-direction:column;justify-content:center}
+.about blockquote{margin:14px 0 26px;font-size:clamp(28px,3.6vw,44px);font-weight:500;letter-spacing:-.035em;line-height:1.08}
+.about blockquote .it{font-size:1.1em}
+.about .txt p{color:var(--muted);max-width:52ch}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.nums div{background:var(--bg);border-radius:18px;padding:16px}
+.nums b{display:block;font:500 clamp(30px,3.6vw,40px)/1 var(--sans);letter-spacing:-.04em}
+.nums span{font-size:13px;color:var(--muted)}
+.eyebrow{font-weight:600;font-size:14px}
+@media(min-width:1000px){.about .inner{grid-template-columns:.9fr 1.1fr}.about .ph{aspect-ratio:auto;min-height:620px}}
+</style>
+<section class="band about" id="about" aria-labelledby="h-about" style="padding-top:0">
+  <div class="wrap"><div class="inner">
+    <figure class="ph rv"><img src="images/elena.webp" alt="Florist arranging roses and hydrangeas at her worktable" loading="lazy"></figure>
+    <div class="txt panel-w rv">
+      <p class="eyebrow">Meet Elena</p>
+      <h2 id="h-about" class="sr">About Elena Ruiz</h2>
+      <blockquote>“I started with one folding table at the Sunday market and <span class="it">three buckets</span> of zinnias.”</blockquote>
+      <p>I'm Elena Ruiz. Nine years later I'm still at the market every Sunday, folding table and all. In between, Wild Fern grew into a little studio in a Seminole Heights bungalow, where every bouquet is made by hand, one at a time.</p>
+      <div class="nums"><div><b>9</b><span>years arranging</span></div><div><b>2pm</b><span>same-day cutoff</span></div><div><b>40+</b><span>weddings a year</span></div></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- WEDDINGS -->
+<style>
+.wed .inner{background:var(--fern);color:#fff;border-radius:40px;padding:clamp(28px,5vw,64px);display:grid;gap:40px;position:relative;overflow:hidden}
+.wed h2 .it{color:var(--peach)}
+.wed p{color:rgba(255,255,255,.75);max-width:44ch}
+.wed ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:8px}
+.wed li{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.08)}
+.wed li span{color:rgba(255,255,255,.65);text-align:right}
+.wed .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wed .pics figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:3/4}
+.wed .pics figure:last-child{margin-top:48px}
+.wed .pics img{width:100%;height:100%;object-fit:cover}
+.wed .fl{width:clamp(120px,16vw,220px);right:-30px;top:-40px;z-index:2;opacity:.95}
+@media(min-width:1000px){.wed .inner{grid-template-columns:1fr 1fr;align-items:center;gap:72px}}
+</style>
+<section class="wed" id="weddings" aria-labelledby="h-wed">
+  <div class="wrap"><div class="inner">
+    <img class="fl" data-speed="0.05" src="images/wtulip.webp" alt="" aria-hidden="true">
+    <div class="rv">
+      <p class="eyebrow" style="color:var(--peach)">Weddings &amp; small events</p>
+      <h2 id="h-wed" style="margin-top:12px">Small weddings, <span class="it">big feelings</span></h2>
+      <p style="margin-top:20px">Backyard vows, courthouse mornings, a 40-person dinner under string lights. We take a handful of weddings each month so each one gets our full attention.</p>
+      <ul><li>First conversation<span>Free, 30 minutes</span></li><li>What we make<span>Bouquets, tables, arches</span></li><li>Typical investment<span>$1,500 – $4,500</span></li></ul>
+      <a class="btn w" href="#contact">Request a quote</a>
+    </div>
+    <div class="pics rv">
+      <figure><img src="images/wed1.webp" alt="Bride holding a lush bouquet of red and pink roses" loading="lazy"></figure>
+      <figure><img src="images/wed2.webp" alt="Wedding arch with a floral spray and draped linen" loading="lazy"></figure>
+    </div>
+  </div></div>
+</section>
+
+<!-- PRE-ORDER + REVIEWS -->
+<style>
+.pre{display:grid;gap:12px;padding-top:12px}
+.pre article{background:var(--white);border-radius:var(--r);padding:28px;display:grid;gap:10px;position:relative;overflow:hidden}
+.pre article .when{font-size:13px;font-weight:500;color:var(--coral)}
+.pre h3{font-size:clamp(30px,3.4vw,40px)}.pre h3 .it{font-size:1.1em}
+.pre p{color:var(--muted);margin:0;max-width:40ch}
+.pre a{justify-self:start;font-weight:500;text-underline-offset:5px;min-height:44px;display:inline-flex;align-items:center}
+.pre .fl{width:110px;right:16px;bottom:-14px;filter:none;opacity:.95}
+@media(min-width:800px){.pre{grid-template-columns:1fr 1fr}.pre .fl{width:150px}}
+.rev .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:36px}
+.chip{font:500 12.5px var(--sans);padding:8px 13px;border-radius:999px;background:var(--white)}
+.quotes{display:grid;gap:12px}
+.quotes figure{margin:0;background:var(--white);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.quotes blockquote{margin:0;font-size:clamp(20px,2vw,24px);font-weight:500;letter-spacing:-.025em;line-height:1.22}
+.quotes figure:first-child{background:var(--ink);color:#fff}
+.quotes figure:first-child blockquote{font:italic 400 clamp(28px,3vw,38px)/1.12 var(--serif);letter-spacing:-.01em}
+.quotes figcaption{font-size:14px;color:var(--muted)}.quotes figure:first-child figcaption{color:rgba(255,255,255,.65)}
+.quotes figcaption b{font-weight:600;color:inherit}
+@media(min-width:1000px){.quotes{grid-template-columns:1.4fr 1fr 1fr}}
+</style>
+<section class="band rev" aria-labelledby="h-rev">
+  <div class="wrap">
+    <div class="top rv"><h2 id="h-rev">Kind <span class="it">words</span></h2><span class="chip">Sample reviews</span></div>
+    <div class="quotes rv">
+      <figure><blockquote>“I ordered at 1:40 from my desk in Atlanta. My mom had peonies on her porch by five, and Elena texted me the photo.”</blockquote><figcaption><b>Marisol T.</b> · Same-day delivery</figcaption></figure>
+      <figure><blockquote>“Our wedding flowers looked like they'd been picked from a garden that morning.”</blockquote><figcaption><b>Jenna &amp; Cole</b> · Wedding, Ybor City</figcaption></figure>
+      <figure><blockquote>“The weekly flowers are the best $40 I spend. The table is never the same twice.”</blockquote><figcaption><b>Priya S.</b> · Weekly flowers</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<style>
+.faq .inner{display:grid;gap:30px;padding:clamp(28px,5vw,64px)}
+@media(min-width:1000px){.faq .inner{grid-template-columns:.8fr 1.2fr;gap:80px}.faq .stick{position:sticky;top:120px;align-self:start}}
+.faq .stick .sub{margin-top:18px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-size:clamp(18px,1.8vw,21px);font-weight:500;letter-spacing:-.02em;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--bg);position:relative;transition:transform .45s var(--ease),background .3s}
+summary i::before,summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+details[open] summary i{transform:rotate(135deg);background:var(--peach)}
+details p{color:var(--muted);max-width:58ch;padding-bottom:22px;margin:0}
+</style>
+<section class="faq" id="faq" aria-labelledby="h-faq">
+  <div class="wrap"><div class="inner panel-w">
+    <div class="stick rv"><h2 id="h-faq">Good <span class="it">questions</span></h2><p class="sub">Anything else? Text us. A real person answers, usually Elena.</p></div>
+    <div class="rv">
+      <details><summary>What's the cutoff for same-day delivery?<i aria-hidden="true"></i></summary><p>Order by 2pm, Monday to Saturday, and we deliver between 3 and 7pm. Orders after 2pm go out on the next delivery day. For Valentine's and Mother's Day, text us to join the pre-order list.</p></details>
+      <details><summary>Where do you deliver?<i aria-hidden="true"></i></summary><p>Across Tampa: Seminole Heights, Tampa Heights, Ybor City, Hyde Park, South Tampa, Westshore, Carrollwood, Temple Terrace and nearby. Delivery is $15. Further out? Text us, we can often make it work.</p></details>
+      <details><summary>Can I choose the exact flowers?<i aria-hidden="true"></i></summary><p>You choose the style, size and color mood. We pick the stems that look best that morning, so you always get the freshest version of what you asked for.</p></details>
+      <details><summary>How does the weekly subscription work?<i aria-hidden="true"></i></summary><p>Fresh flowers every week on the day you choose. Skip or pause anytime by text. No fees, no contract. Pickup or delivery.</p></details>
+    </div>
+  </div></div>
+</section>
+
+<!-- VISIT -->
+<style>
+.visit{padding-top:12px}
+.grid3{display:grid;gap:12px;margin-top:12px;text-align:left}
+.vc{background:var(--white);border-radius:var(--r);padding:28px}
+.vc h3{font-size:24px;margin-bottom:14px}
+.vc address{font-style:normal;font-size:18px;line-height:1.45;margin-bottom:14px}
+.vc address span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:11px 0;border-top:1px solid var(--line)}.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.today td{color:var(--fern);font-weight:600}
+.lbl{font:500 14px var(--sans);display:block;margin-bottom:8px}
+.inp{width:100%;font:400 16px var(--sans);padding:14px 16px;border:1px solid transparent;border-radius:14px;background:var(--bg);color:var(--ink);transition:border-color .25s,box-shadow .25s,background .25s}
+.inp:focus{outline:none;background:#fff;border-color:var(--ink);box-shadow:0 0 0 4px rgba(224,103,74,.18)}
+.zipmsg{font-size:14px;margin:8px 0 0;min-height:1.4em}
+.zipmsg.ok{color:var(--fern)}.zipmsg.no{color:#A6452B}
+.zones{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.zones span{font-size:13px;padding:6px 11px;border-radius:999px;background:var(--bg)}
+@media(min-width:1000px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+
+
+<!-- CONTACT -->
+<style>
+.contact{position:relative;overflow:hidden;text-align:center}
+.contact h2{font-size:clamp(50px,9.6vw,140px);line-height:.95;letter-spacing:-.05em}
+.contact h2 .it{font-size:1.06em}
+.contact .sub{margin:24px auto 30px}
+.contact .ctas{justify-content:center}
+.contact .fl{z-index:-1}
+.c1{width:clamp(90px,16vw,240px);left:-3%;top:clamp(10px,3vw,40px)}.c2{width:clamp(90px,15vw,230px);right:-3%;top:clamp(200px,24vw,320px)}
+@media(max-width:700px){.c1{left:-34px;top:0}.c2{right:-34px;top:330px}}
+.links{display:grid;gap:10px;margin-top:56px}
+.links div{background:var(--white);border-radius:22px;padding:20px;text-align:left}
+.links span{font-size:13px;color:var(--muted);display:block}
+.links a{text-decoration:none;font-size:clamp(20px,2.2vw,26px);font-weight:500;letter-spacing:-.03em}
+.links a:hover{font-family:var(--serif);font-style:italic;font-weight:400}
+@media(min-width:800px){.links{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="band contact" id="contact" aria-labelledby="h-contact" style="isolation:isolate">
+  <img class="fl c1" src="images/cosmos.webp" alt="" aria-hidden="true">
+  <img class="fl c2" src="images/rose2.webp" alt="" aria-hidden="true">
+  <div class="wrap">
+    <h2 id="h-contact" class="rv">Let's send something <span class="it">lovely</span></h2>
+    <p class="sub rv">Order online, call before 2pm, or text us a photo of the feeling you're going for. We'll take it from there.</p>
+    <div class="ctas rv"><a class="btn" href="#shop" data-open>Order flowers</a><a class="btn ghost" href="tel:5555550123">Call the studio</a></div>
+    <div class="links rv">
+      <div><span>Call or text</span><a href="tel:5555550123">(555) 555-0123</a></div>
+      <div><span>Instagram</span><a href="#contact">@wildfernflorals</a></div>
+    </div>
+    <div id="visit" class="visit-in"><div class="grid3">
+      <div class="vc rv"><h3>The studio</h3><address>1207 E Fernleaf Street<br>Tampa, FL 33604<span>Seminole Heights · the green bungalow with the bike rack. Free street parking.</span></address></div>
+      <div class="vc rv"><h3>Hours</h3><table class="hours" aria-label="Opening hours"><tbody id="hours">
+        <tr data-d="1"><td>Monday</td><td>Deliveries only</td></tr><tr data-d="2"><td>Tue – Fri</td><td>9am – 6pm</td></tr><tr data-d="6"><td>Saturday</td><td>9am – 4pm</td></tr><tr data-d="0"><td>Sunday</td><td>At the market, 9am – 1pm</td></tr>
+      </tbody></table></div>
+      <div class="vc rv"><h3>Delivery area</h3><label class="lbl" for="zipq">Check your ZIP code</label><input class="inp" id="zipq" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="e.g. 33604"><p class="zipmsg" id="zipq-msg" aria-live="polite"></p>
+        <div class="zones"><span>Seminole Heights</span><span>Tampa Heights</span><span>Ybor City</span><span>Hyde Park</span><span>South Tampa</span><span>Westshore</span><span>Carrollwood</span></div></div>
+    </div></div>
+  </div>
+</section>
+</main>
+
+<style>
+.ft{padding:0 0 24px}
+.ft .inner{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center;background:var(--ink);color:rgba(255,255,255,.7);border-radius:var(--r);padding:26px 28px;font-size:14px}
+.ft .logo{color:#fff}
+.ft a{color:#fff;text-underline-offset:3px}
+.dock{position:fixed;left:10px;right:10px;bottom:max(10px,env(safe-area-inset-bottom));z-index:50;display:flex;align-items:center;gap:12px;background:rgba(20,22,20,.92);backdrop-filter:blur(12px);color:#fff;padding:8px 8px 8px 20px;border-radius:999px;box-shadow:0 18px 36px -16px rgba(20,22,20,.6);transition:transform .5s var(--ease)}
+.dock small{flex:1;font-size:12.5px;line-height:1.3;color:rgba(255,255,255,.7)}.dock small b{display:block;color:#fff;font-size:14px;font-weight:500}
+.dock .btn{min-height:46px;padding:0 20px}
+.dock.hide{transform:translateY(150%)}
+@media(min-width:1000px){.dock{display:none}body{padding-bottom:0}}
+.veil{position:fixed;inset:0;background:rgba(20,22,20,.35);backdrop-filter:blur(3px);z-index:70;opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+.veil.open{opacity:1;visibility:visible;transition:opacity .4s}
+.panel{position:fixed;z-index:71;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;overscroll-behavior:contain;background:var(--white);border-radius:26px 26px 0 0;padding:18px clamp(20px,4vw,32px) calc(28px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .55s var(--ease),visibility 0s .55s}
+.panel.open{transform:none;visibility:visible;transition:transform .55s var(--ease)}
+@media(min-width:900px){.panel{left:auto;top:10px;right:10px;bottom:10px;width:470px;max-height:none;border-radius:26px;transform:translateX(110%)}}
+.grab{width:40px;height:4px;border-radius:4px;background:var(--line);margin:0 auto 12px}
+@media(min-width:900px){.grab{display:none}}
+.panel header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.panel h2{font-size:36px}
+.x-btn{width:44px;height:44px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer;flex:none}
+.x-btn:hover{background:var(--peach)}
+.fs{border:0;padding:0;margin:22px 0 0}
+.fs legend{font:500 14px var(--sans);margin-bottom:10px;padding:0}
+.opts{display:grid;gap:8px}.opts.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.opt>span{display:flex;align-items:center;gap:12px;border-radius:16px;padding:10px 14px;font-size:15px;line-height:1.25;background:var(--bg);border:1.5px solid transparent;transition:border-color .25s,background .25s}
+.opt>span img{width:40px;height:40px;object-fit:contain;flex:none}
+.opt b{display:block;font-weight:500}.opt small{display:block;color:var(--muted);font-size:13px}
+.opt input:checked+span{border-color:var(--ink);background:#fff}
+.opt input:focus-visible+span{outline:2px solid var(--coral);outline-offset:2px}
+.opt input:disabled+span{opacity:.45}
+.count{font-size:12.5px;color:var(--muted);text-align:right;margin:4px 0 0}
+.sum{margin-top:24px;background:var(--bg);border-radius:18px;padding:16px 18px;font-size:15px}
+.sum div{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.sum .tot{font-size:26px;font-weight:500;letter-spacing:-.03em;padding-top:10px}
+.panel .btn{width:100%;margin-top:16px}
+.done{text-align:center;padding:36px 0}
+.gather{position:relative;height:150px;width:200px;margin:0 auto}
+.gather img{position:absolute;bottom:0;height:120px;width:auto;left:50%;transform-origin:50% 100%;filter:drop-shadow(0 10px 12px rgba(20,22,20,.15))}
+.gather img:nth-child(1){animation:g1 1.2s var(--ease) both}.gather img:nth-child(2){height:140px;animation:g2 1.2s var(--ease) .1s both;z-index:2}.gather img:nth-child(3){animation:g3 1.2s var(--ease) .2s both}
+@keyframes g1{from{transform:translateX(-160%) rotate(-40deg);opacity:0}to{transform:translateX(-85%) rotate(-14deg)}}
+@keyframes g2{from{transform:translateX(-50%) translateY(60px);opacity:0}to{transform:translateX(-50%)}}
+@keyframes g3{from{transform:translateX(60%) rotate(40deg);opacity:0}to{transform:translateX(-15%) rotate(14deg)}}
+.opt .ad{margin-left:auto;font-weight:500;font-size:14px;white-space:nowrap}
+.done h3{font-size:40px;margin:18px 0 10px}
+.done p{color:var(--muted)}
+</style>
+<footer class="ft"><div class="wrap"><div class="inner">
+  <span class="logo">Wild Fern <i>florals</i></span>
+  <span>1207 E Fernleaf St, Tampa, FL 33604 · (555) 555-0123</span>
+  <span>Concept site designed by <a href="https://baristudiodesign.com">Bari Studio</a> · © 2026</span>
+</div></div></footer>
+<div class="dock" id="dock"><small><b>Same-day delivery</b><span data-cutoff-short>Order by 2pm</span></small><a class="btn w" href="#shop" data-open>Order flowers</a></div>
+<div class="veil" id="veil"></div>
+<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="p-title" tabindex="-1">
+  <div class="grab" aria-hidden="true"></div>
+  <form id="oform" novalidate>
+    <header><h2 id="p-title">Your <span class="it">order</span></h2><button type="button" class="x-btn" data-close aria-label="Close order">×</button></header>
+    <fieldset class="fs"><legend>Arrangement</legend><div class="opts" id="o-prod"></div></fieldset>
+    <fieldset class="fs"><legend>Size</legend><div class="opts c3" id="o-size"></div></fieldset>
+    <fieldset class="fs"><legend>When</legend><div class="opts" id="o-when"></div></fieldset>
+    <fieldset class="fs"><legend>Delivering to</legend><div class="opts c3" id="o-to"></div></fieldset>
+    <div class="fs" id="svcwrap" hidden><label class="lbl" for="o-svc">Service or visiting time</label><input class="inp" id="o-svc" placeholder="e.g. Saturday 11am, the chapel on Florida Ave"></div>
+    <div class="fs" id="zipwrap"><label class="lbl" for="o-zip">Delivery ZIP code</label><input class="inp" id="o-zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="e.g. 33604"><p class="zipmsg" id="zipmsg" aria-live="polite"></p></div>
+    <div class="fs"><label class="lbl" for="o-card">Card message <span style="font-weight:400;color:var(--muted)">· written by hand</span></label><textarea class="inp" id="o-card" rows="3" maxlength="180" placeholder="Happy birthday, Mom. Wish I were there. — Ana"></textarea><p class="count"><span id="o-count">0</span>/180</p></div>
+    <fieldset class="fs"><legend>Add a little extra</legend><div class="opts" id="o-add"></div></fieldset>
+    <div class="sum" id="o-sum"></div>
+    <button class="btn" type="submit">Continue to checkout</button>
+  </form>
+  <div class="done" id="o-done" hidden>
+    <div class="gather" aria-hidden="true"><img src="images/coral.webp" alt=""><img src="images/rose.webp" alt=""><img src="images/gerbera.webp" alt=""></div>
+    <h3>Almost <span class="it">there</span></h3>
+    <p id="o-done-txt"></p>
+    <p style="font-size:13px">Concept site: on a live site, secure checkout (Shopify or Square) opens here.</p>
+    <button class="btn ghost" type="button" data-close>Back to the flowers</button>
+  </div>
+</aside>
+
+<script>
+{
+const IMG={"coral": "images/coral.webp", "cosmos": "images/cosmos.webp", "dahlia": "images/dahlia.webp", "elena": "images/elena.webp", "gerbera": "images/gerbera.webp", "jar": "images/jar.webp", "lilies": "images/lilies.webp", "poppy": "images/poppy.webp", "rose": "images/rose.webp", "rose2": "images/rose2.webp", "wed1": "images/wed1.webp", "wed2": "images/wed2.webp", "wtulip": "images/wtulip.webp", "yellow": "images/yellow.webp"};
+document.body.classList.remove('no-js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const labels={s:'Small',m:'Medium',l:'Large'};
+const products=[
+ {id:'bouquet',name:'Daily <span class="it">bouquet</span>',word:'bouquet',desc:'Hand-tied and wrapped in paper. Whatever was prettiest at the market this morning.',prices:{s:55,m:75,l:105},per:'',img:'images/rose.webp',note:{s:'6–8 stems',m:'10–12',l:'16–18'},tag:'Most loved'},
+ {id:'vase',name:'Vase <span class="it">arrangement</span>',word:'vase',desc:'Arranged in a ceramic vase you keep. Lush and ready for the table.',prices:{s:85,m:120,l:165},per:'',img:'images/lilies.webp',note:{s:'Bud vase',m:'Table',l:'Statement'},tag:'Vase included'},
+ {id:'weekly',name:'Weekly <span class="it">flowers</span>',word:'weekly',desc:'A fresh bouquet every week, on the day you pick. Skip or pause anytime by text.',prices:{s:40,m:60,l:85},per:'/ week',img:'images/jar.webp',note:{s:'Petite',m:'Classic',l:'Abundant'},tag:'Pause anytime'}
+];
+const plain=n=>n.replace(/<[^>]+>/g,'');
+const cards=document.getElementById('cards');
+cards.innerHTML=products.map(p=>`
+ <article class="card rv" data-size="m" data-id="${p.id}">
+  <div class="tile"><span class="word" aria-hidden="true">${p.word}</span><img src="${p.img}" alt="${plain(p.name)}, shown at the selected size" loading="lazy"><span class="tag">${p.tag}</span></div>
+  <div class="bd">
+   <h3>${p.name}</h3>
+   <p class="d">${p.desc}</p>
+   <div class="sizes" role="group" aria-label="Choose a size for ${plain(p.name)}">${['s','m','l'].map(k=>`<button type="button" data-k="${k}" aria-pressed="${k==='m'}">${labels[k]}<small>${p.note[k]}</small></button>`).join('')}</div>
+   <div class="buy"><p class="price" aria-live="polite"><span class="sr">Price </span>$<span data-price>${p.prices.m}</span>${p.per?`<small>${p.per}</small>`:''}</p><button class="btn" type="button" data-order>Order</button></div>
+  </div>
+ </article>`).join('');
+function tween(el,from,to){
+ if(reduce||from===to){el.textContent=to;return}
+ const t0=performance.now(),d=450;
+ const step=t=>{const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(step)};
+ requestAnimationFrame(step);
+}
+cards.addEventListener('click',e=>{
+ const b=e.target.closest('.sizes button');
+ if(b){const card=b.closest('.card'),p=products.find(x=>x.id===card.dataset.id),k=b.dataset.k;
+  card.dataset.size=k;card.querySelectorAll('.sizes button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  const el=card.querySelector('[data-price]');tween(el,+el.textContent,p.prices[k]);return}
+ const o=e.target.closest('[data-order]');
+ if(o){const card=o.closest('.card');openOrder(card.dataset.id,card.dataset.size,o)}
+});
+cards.addEventListener('keydown',e=>{
+ const b=e.target.closest('.sizes button');if(!b||!['ArrowLeft','ArrowRight'].includes(e.key))return;
+ const all=[...b.parentNode.children],n=all[(all.indexOf(b)+(e.key==='ArrowRight'?1:2))%3];n.focus();n.click();e.preventDefault();
+});
+
+function tampaNow(){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour12:false,weekday:'short',hour:'2-digit',minute:'2-digit'}).formatToParts(new Date());
+ const g=t=>parts.find(p=>p.type===t).value;
+ return{day:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),h:+g('hour')%24,m:+g('minute')};
+}
+function tick(){
+ const n=tampaNow(),left=840-(n.h*60+n.m),open=n.day!==0&&left>0;
+ const lbl=document.querySelector('[data-cutoff-label]'),tm=document.querySelector('[data-cutoff-time]');
+ if(open){const h=Math.floor(left/60),m=left%60;
+  lbl.textContent='Time left for same-day';tm.textContent=h?`${h}h ${String(m).padStart(2,'0')}m`:`${m} min`;
+  document.querySelectorAll('[data-cutoff-short]').forEach(e=>e.textContent=`Order in the next ${h?h+'h ':''}${m}m for same-day delivery`);
+ }else{const next=(n.day===6||n.day===0)?'Monday':'tomorrow';
+  lbl.textContent=n.day===0?"We're at the market today":"Today's cutoff has passed";
+  tm.textContent=`Delivers ${next}`;
+  document.querySelectorAll('[data-cutoff-short]').forEach(e=>e.textContent=`Order now for ${next} delivery`);}
+ document.querySelectorAll('#hours tr').forEach(r=>{const d=+r.dataset.d;r.classList.toggle('today',d===n.day||(d===2&&n.day>=2&&n.day<=5))});
+}
+tick();setInterval(tick,30000);
+
+const menu=document.querySelector('.menu'),drawer=document.getElementById('drawer');
+function setMenu(o){menu.setAttribute('aria-expanded',o);drawer.classList.toggle('open',o)}
+menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
+drawer.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+
+const ZIPS=['33602','33603','33604','33605','33606','33607','33609','33610','33611','33612','33613','33614','33615','33616','33617','33618','33619','33620','33624','33625','33626','33629','33634','33635','33637','33647'];
+const panel=document.getElementById('panel'),veil=document.getElementById('veil'),form=document.getElementById('oform'),done=document.getElementById('o-done');
+let st={p:'bouquet',k:'m',when:'today',to:'home',add:[]},lastFocus=null;
+const ADDS=[{id:'vase',t:'Ceramic vase',d:'Keep it forever',p:18},{id:'choc',t:'Chocolate truffles',d:'Six, from a Tampa chocolatier',p:14},{id:'candle',t:'Soy candle',d:'Fig &amp; cedar, 8 oz',p:22}];
+const TO=[{v:'home',t:'Home'},{v:'work',t:'Business'},{v:'service',t:'Funeral home or hospital'}];
+document.getElementById('o-prod').innerHTML=products.map(p=>`<label class="opt"><input type="radio" name="prod" value="${p.id}"><span><img src="${p.img}" alt=""><span><b>${plain(p.name)}</b><small>from $${p.prices.s}${p.per?' '+p.per:''}</small></span></span></label>`).join('');
+function whenOpts(){
+ const n=tampaNow(),same=n.day!==0&&(n.h*60+n.m)<840,next=(n.day===6||n.day===0)?'Monday':'Tomorrow';
+ return[{v:'today',t:'Today, 3–7pm',d:same?'Same-day delivery':'Cutoff has passed',dis:!same},{v:'next',t:`${next}, 3–7pm`,d:'Delivery'},{v:'pickup',t:'Pick up at the studio',d:'Free · ready in 2 hours'}];
+}
+function renderOrder(){
+ const p=products.find(x=>x.id===st.p);form.prod.value=st.p;
+ document.getElementById('o-size').innerHTML=['s','m','l'].map(k=>`<label class="opt"><input type="radio" name="size" value="${k}" ${k===st.k?'checked':''}><span><span><b>${labels[k]}</b><small>$${p.prices[k]}</small></span></span></label>`).join('');
+ const w=whenOpts();if(w[0].dis&&st.when==='today')st.when='next';
+ document.getElementById('o-when').innerHTML=w.map(o=>`<label class="opt"><input type="radio" name="when" value="${o.v}" ${o.v===st.when?'checked':''} ${o.dis?'disabled':''}><span><span><b>${o.t}</b><small>${o.d}</small></span></span></label>`).join('');
+ document.getElementById('zipwrap').hidden=st.when==='pickup';
+ document.getElementById('o-to').innerHTML=TO.map(o=>`<label class="opt"><input type="radio" name="to" value="${o.v}" ${o.v===st.to?'checked':''} ${st.when==='pickup'?'disabled':''}><span><span><b style="font-size:13.5px">${o.t}</b></span></span></label>`).join('');
+ document.getElementById('svcwrap').hidden=!(st.to==='service'&&st.when!=='pickup');
+ const adds=ADDS.filter(a=>!(a.id==='vase'&&st.p==='vase'));st.add=st.add.filter(id=>adds.some(a=>a.id===id));
+ document.getElementById('o-add').innerHTML=adds.map(a=>`<label class="opt"><input type="checkbox" name="add" value="${a.id}" ${st.add.includes(a.id)?'checked':''}><span><span><b>${a.t}</b><small>${a.d}</small></span><span class="ad">+$${a.p}</span></span></label>`).join('');
+ const extra=st.add.reduce((t,id)=>t+ADDS.find(a=>a.id===id).p,0);
+ const fee=st.when==='pickup'?0:15,price=p.prices[st.k]+extra;
+ document.getElementById('o-sum').innerHTML=`<div><span>${labels[st.k]} ${plain(p.name).toLowerCase()}</span><span>$${p.prices[st.k]}${p.per?' '+p.per:''}</span></div>${extra?`<div><span>Extras</span><span>$${extra}</span></div>`:''}<div><span>${fee?'Delivery':'Pickup'}</span><span>${fee?'$'+fee:'Free'}</span></div><div class="tot"><span>Total</span><span>$${price+fee}</span></div>`;
+}
+function openOrder(id,k,from){
+ if(id)st.p=id;if(k)st.k=k;lastFocus=from||document.activeElement;
+ form.hidden=false;done.hidden=true;renderOrder();
+ panel.classList.add('open');veil.classList.add('open');document.body.style.overflow='hidden';
+ setTimeout(()=>panel.focus(),60);
+}
+function closeOrder(){panel.classList.remove('open');veil.classList.remove('open');document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-open]');if(a){e.preventDefault();setMenu(false);openOrder(null,null,a)}
+ if(e.target.closest('[data-close]')||e.target===veil)closeOrder();
+});
+form.addEventListener('change',e=>{
+ if(e.target.name==='prod')st.p=e.target.value;
+ if(e.target.name==='size')st.k=e.target.value;
+ if(e.target.name==='when')st.when=e.target.value;
+ if(e.target.name==='to')st.to=e.target.value;
+ if(e.target.name==='add')st.add=[...form.querySelectorAll('input[name=add]:checked')].map(x=>x.value);
+ renderOrder();
+});
+function zipCheck(input,out,okTxt,noTxt){
+ const v=input.value.replace(/\D/g,'');input.value=v;
+ if(v.length<5){out.textContent='';out.className='zipmsg';return null}
+ const ok=ZIPS.includes(v);out.textContent=ok?okTxt:noTxt;out.className='zipmsg '+(ok?'ok':'no');return ok;
+}
+const zip=document.getElementById('o-zip'),zipmsg=document.getElementById('zipmsg');
+const zOk='Good news, we deliver there.',zNo="That's outside our usual area. Text us and we'll see what we can do.";
+zip.addEventListener('input',()=>zipCheck(zip,zipmsg,zOk,zNo));
+const zq=document.getElementById('zipq'),zqm=document.getElementById('zipq-msg');
+zq.addEventListener('input',()=>zipCheck(zq,zqm,'Yes! Same-day delivery, $15.','Outside our usual area. Text us, we often make it work.'));
+const note=document.getElementById('o-card');note.addEventListener('input',()=>document.getElementById('o-count').textContent=note.value.length);
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ if(st.when!=='pickup'&&!zipCheck(zip,zipmsg,zOk,zNo)){if(!zipmsg.textContent){zipmsg.textContent='Add a 5-digit Tampa ZIP code so we can check delivery.';zipmsg.className='zipmsg no'}zip.focus();return}
+ const p=products.find(x=>x.id===st.p),w=whenOpts().find(o=>o.v===st.when);
+ document.getElementById('o-done-txt').textContent=`${labels[st.k]} ${plain(p.name).toLowerCase()}, ${w.t.toLowerCase()}${note.value?', with your note':''}.`;
+ form.hidden=true;done.hidden=false;
+});
+addEventListener('keydown',e=>{if(e.key==='Escape'){if(panel.classList.contains('open'))closeOrder();else setMenu(false)}});
+
+const dock=document.getElementById('dock');
+const dockObs=new IntersectionObserver(es=>{dock.classList.toggle('hide',es.some(x=>x.isIntersecting))},{threshold:.2});
+document.querySelectorAll('.hero .ctas,#contact').forEach(el=>dockObs.observe(el));
+const rvObs=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');rvObs.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>rvObs.observe(el));
+
+/* market ticker */
+const stems=['Ranunculus','Garden roses','Florida sunflowers','Silver dollar eucalyptus','Peach stock','Lisianthus','Spray roses','Dahlias from Plant City','Sweet peas','Wax flower'];
+document.getElementById('track').innerHTML=[...stems,...stems].map(x=>`<span>${x}</span>`).join('');
+
+/* parallax: cut-out flowers drift at their own speed */
+if(!reduce){
+ const items=[...document.querySelectorAll('[data-speed]')];let ticking=false;
+ const run=()=>{const vh=innerHeight;items.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;const off=(r.top+r.height/2-vh/2)*+el.dataset.speed;el.style.translate=`0 ${off.toFixed(1)}px`});ticking=false};
+ addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(run)}},{passive:true});run();
+}
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Honey & Oak Hair Studio — Color, cuts & balayage in South End, Charlotte</title>
+<meta name="claude:search" content="A one-page concept website for a fictional hair salon in Charlotte's South End, designed by Bari Studio for its portfolio. A woman with swinging balayage hair stands in front of a giant honey wordmark while silky hair strands move with the mouse; a single strand of hair draws itself down the page as you scroll, a line-art blow dryer, scissors and round brush move with the scroll. Visitors compare prices by stylist level, book with a specific stylist, filter a polaroid moodboard, and read first-visit steps, FAQs and hours.">
+<meta name="description" content="Honey & Oak is a five-stylist hair studio in South End, Charlotte. Dimensional color, balayage, cuts and treatments, with free color consultations. Book with the stylist you love.">
+<meta name="theme-color" content="#D99A30">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..800,0..100;1,9..144,300..700,0..100&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Honey & Oak v3: magazine cover + one strand of hair that runs through the page. Honey, cream, oak, soft black. */
+:root{color-scheme:light;--honey:#D99A30;--honey-2:#E8B455;--honey-soft:#F3D59A;--honey-ink:#87510F;--cream:#F6EEE2;--paper:#FCF8F2;--oak:#5E3F27;--oak-2:#7A5434;--ink:#1E1915;--ink-2:#4B423A;--line:#E3D5C2;--serif:"Fraunces",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;--gut:clamp(20px,5vw,56px);--ease:cubic-bezier(.22,.8,.24,1);
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream) var(--grain);color:var(--ink);font:16.5px/1.6 var(--sans);overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;margin:0;letter-spacing:-.02em;text-wrap:balance;font-variation-settings:"opsz" 144,"SOFT" 60}
+h2{font-size:clamp(2.3rem,7.4vw,4.4rem)}em{font-style:italic;font-weight:300}
+p{margin:0;text-wrap:pretty}a{color:inherit}img,svg{display:block;max-width:100%}img{height:auto}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:var(--gut);position:relative;z-index:2}
+.kicker{font-size:.92rem;font-weight:600;color:var(--honey-ink);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:1.5px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);font:600 1rem/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:transform .35s var(--ease),background .25s,color .25s,box-shadow .35s var(--ease)}
+.btn svg{transition:transform .35s var(--ease)}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(30,25,21,.6)}.btn:hover svg{transform:translateX(4px)}.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.btn.honey{background:var(--honey);border-color:var(--honey);color:var(--ink)}
+:focus-visible{outline:3px solid var(--honey-ink);outline-offset:3px;border-radius:6px}
+.ph{display:block;width:100%;height:100%;object-fit:cover}
+.tool{color:var(--ink);fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tool .f{fill:var(--paper)}
+section{position:relative}
+.js .rise{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rise{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.concept{background:var(--ink);color:#EFE5D6;font-size:.78rem;text-align:center;padding:7px 16px;line-height:1.4}
+.concept a{color:var(--honey-soft);text-underline-offset:3px}
+.top{position:sticky;top:0;z-index:40;background:var(--honey);transition:box-shadow .3s}
+.top.scrolled{box-shadow:0 8px 24px -18px rgba(30,25,21,.55)}
+.top .bar{display:flex;align-items:center;justify-content:space-between;height:62px;gap:20px;max-width:1240px;margin-inline:auto;padding-inline:var(--gut)}
+.logo{display:flex;align-items:baseline;gap:6px;text-decoration:none;font-family:var(--serif);font-variation-settings:"opsz" 144,"SOFT" 100;font-size:1.45rem;letter-spacing:-.02em;white-space:nowrap;color:var(--ink)}
+.logo i{font-weight:300}.logo small{font:600 .64rem/1 var(--sans);opacity:.8}
+.nav{display:none}
+.nav a{text-decoration:none;font-weight:600;font-size:.95rem;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.menu-btn{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;font:600 .95rem var(--sans);color:var(--ink);cursor:pointer}
+.sheet{position:fixed;inset:0;z-index:60;background:var(--ink);color:var(--paper);padding:20px var(--gut) 120px;display:flex;flex-direction:column;gap:2px;transform:translateY(-102%);transition:transform .55s var(--ease);visibility:hidden;overflow:auto}
+.sheet.open{transform:none;visibility:visible}
+.sheet .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.sheet .logo{color:var(--paper)}.sheet .menu-btn{border-color:var(--paper);color:var(--paper)}
+.sheet a.l{font-family:var(--serif);font-size:2.3rem;text-decoration:none;padding:6px 0;border-bottom:1px solid rgba(252,248,242,.14)}
+.sheet a.l:hover{color:var(--honey-2)}
+.sheet p{margin-top:auto;padding-top:24px;color:#CDBFAE;font-size:.95rem}
+.top .btn{display:none}
+@media(min-width:960px){.nav{display:flex;gap:30px}.menu-btn{display:none}.top .btn{display:inline-flex;min-height:44px}}
+</style>
+<div class="concept" role="note">Concept project by <a href="https://baristudiodesign.com" target="_blank" rel="noopener">Bari Studio</a> — this business is fictional</div>
+<header class="top" id="top">
+  <div class="bar">
+    <a class="logo" href="#hero" aria-label="Honey & Oak Hair Studio, back to top">Honey <i>&amp;</i> Oak <small>Hair Studio</small></a>
+    <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#team">Team</a><a href="#gallery">Lookbook</a><a href="#new">First visit</a><a href="#visit">Visit</a></nav>
+    <a class="btn" href="#book" data-book="">Book your appointment</a>
+    <button class="menu-btn" id="menuOpen" aria-expanded="false" aria-controls="sheet">Menu</button>
+  </div>
+</header>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="row"><span class="logo">Honey <i>&amp;</i> Oak</span><button class="menu-btn" id="menuClose">Close</button></div>
+  <a class="l" href="#services">Services &amp; prices</a>
+  <a class="l" href="#team">Our team</a>
+  <a class="l" href="#gallery">Lookbook</a>
+  <a class="l" href="#new">First visit &amp; FAQ</a>
+  <a class="l" href="#visit">Visit &amp; contact</a>
+  <p>2214 Hawthorne Mill Way, South End · (555) 555-0123</p>
+</div>
+
+<main id="main" style="position:relative">
+<!-- one strand of hair that draws itself through the page -->
+<style>
+.strand{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:1;overflow:hidden}
+.strand path{fill:none;stroke-linecap:round}
+</style>
+<svg class="strand" id="strand" aria-hidden="true"></svg>
+
+<!-- Hero -->
+<style>
+.hero{background:var(--honey);overflow:hidden;isolation:isolate}
+.stage{position:relative;height:clamp(430px,min(122vw,60svh),600px);max-width:1400px;margin-inline:auto}
+#silk{position:absolute;inset:0;width:100%;height:100%;z-index:0;touch-action:pan-y}
+.word{position:absolute;left:0;right:0;top:4%;text-align:center;font-family:var(--serif);font-weight:500;font-variation-settings:"opsz" 144,"SOFT" 100;font-size:clamp(7rem,33vw,25rem);line-height:.8;letter-spacing:-.045em;color:var(--paper);margin:0;z-index:1;pointer-events:none;will-change:transform}
+.word span{display:inline-block;animation:rise 1.2s var(--ease) both}
+.word span:nth-child(2){animation-delay:.06s}.word span:nth-child(3){animation-delay:.12s}.word span:nth-child(4){animation-delay:.18s}.word span:nth-child(5){animation-delay:.24s}
+@keyframes rise{from{transform:translateY(40%);opacity:0}to{transform:none;opacity:1}}
+.model{position:absolute;left:50%;bottom:-2px;transform-origin:50% 100%;height:86%;width:auto;max-width:none;transform:translateX(-50%);z-index:2;pointer-events:none;animation:up 1.4s .15s var(--ease) both;will-change:transform}
+@keyframes up{from{opacity:0;translate:0 6%}to{opacity:1;translate:0 0}}
+.amp{position:absolute;z-index:3;font-family:var(--serif);font-style:italic;font-weight:300;color:var(--ink);font-size:clamp(1.6rem,6vw,3.6rem);line-height:1;right:6%;top:47%;pointer-events:none}
+.amp small{display:block;font:600 .72rem/1.3 var(--sans);font-style:normal;margin-top:6px;color:var(--oak)}
+.sticker{position:absolute;z-index:4;left:5%;top:54%;width:clamp(92px,23vw,146px);aspect-ratio:1;border-radius:50%;background:var(--ink);display:grid;place-items:center;text-decoration:none;transition:transform .4s var(--ease)}
+.sticker:hover{transform:scale(1.06) rotate(-6deg)}
+.sticker svg{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);animation:spin 22s linear infinite}
+.sticker b{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(1rem,3.2vw,1.3rem);color:var(--paper);text-align:center;line-height:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hint{position:absolute;z-index:3;left:5%;bottom:5%;font:600 .72rem/1 var(--sans);color:var(--oak);display:flex;gap:8px;align-items:center;pointer-events:none}
+.hint::before{content:"";width:20px;height:1.5px;background:currentColor}
+.drip{display:block;width:100%;height:clamp(30px,5vw,62px);margin:-1px 0 -18px;position:relative;z-index:5}
+.drip path{transform-box:fill-box;transform-origin:top;animation:drip 2.6s .8s var(--ease) both}
+@keyframes drip{from{transform:scaleY(.3)}to{transform:none}}
+.cover .wrap{display:grid;gap:20px;padding-block:30px 64px}
+.cover h1{font-size:clamp(2.4rem,9vw,4.4rem);line-height:.98;letter-spacing:-.03em}
+.cover h1 em{color:var(--honey-ink)}
+.cover .lede{font-size:clamp(1.02rem,2.6vw,1.15rem);color:var(--ink-2);max-width:40ch}
+.cover .ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:960px){
+ .stage{height:min(82vh,800px);min-height:600px}
+ .word{font-size:clamp(12rem,24vw,25rem);top:3%}
+ .model{height:94%}
+ .amp{right:10%;top:52%}.sticker{left:9%;top:58%}
+ .cover .wrap{grid-template-columns:1.1fr .9fr;align-items:end;gap:60px;padding-block:24px 90px}
+ .cover .side{display:grid;gap:22px}
+}
+</style>
+<section class="hero" id="hero" aria-labelledby="h1">
+  <div class="stage" id="stage">
+    <canvas id="silk" aria-hidden="true"></canvas>
+    <p class="word" aria-hidden="true" id="word"><span>H</span><span>o</span><span>n</span><span>e</span><span>y</span></p>
+    <img class="model" id="model" src="images/hero.webp" width="781" height="1500" alt="Woman with long honey balayage hair swinging mid-turn, smiling" fetchpriority="high">
+    <p class="amp" aria-hidden="true">&amp; Oak<small>Hair Studio · South End</small></p>
+    <a class="sticker" href="#new" aria-label="Free color consultation, see your first visit">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circ" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text font-family="Manrope,sans-serif" font-size="9" font-weight="700" fill="#F3D59A"><textPath href="#circ" textLength="236" lengthAdjust="spacing">FREE COLOR CONSULT · FREE COLOR CONSULT · </textPath></text></svg>
+      <b>always<br>free</b>
+    </a>
+    <p class="hint" aria-hidden="true" id="hint">Run your finger through it</p>
+  </div>
+</section>
+<svg class="drip" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><rect width="1440" height="15" fill="#D99A30"/><path d="M19.0 14Q27.0 14 27.0 22L27.0 24.0A13.0 13.0 0 0 0 53.0 24.0L53.0 22Q53.0 14 61.0 14Z" fill="#D99A30" style="animation-delay:0.99s"/><path d="M125.0 14Q133.0 14 133.0 22L133.0 53.0A9.0 9.0 0 0 0 151.0 53.0L151.0 22Q151.0 14 159.0 14Z" fill="#D99A30" style="animation-delay:0.69s"/><path d="M220.0 14Q228.0 14 228.0 22L228.0 23.0A18.0 18.0 0 0 0 264.0 23.0L264.0 22Q264.0 14 272.0 14Z" fill="#D99A30" style="animation-delay:0.64s"/><path d="M424.0 14Q432.0 14 432.0 22L432.0 17.0A15.0 15.0 0 0 0 462.0 17.0L462.0 22Q462.0 14 470.0 14Z" fill="#D99A30" style="animation-delay:0.84s"/><path d="M628.0 14Q636.0 14 636.0 22L636.0 55.0A9.0 9.0 0 0 0 654.0 55.0L654.0 22Q654.0 14 662.0 14Z" fill="#D99A30" style="animation-delay:0.72s"/><path d="M766.0 14Q774.0 14 774.0 22L774.0 13.0A18.0 18.0 0 0 0 810.0 13.0L810.0 22Q810.0 14 818.0 14Z" fill="#D99A30" style="animation-delay:1.18s"/><path d="M966.0 14Q974.0 14 974.0 22L974.0 33.0A9.0 9.0 0 0 0 992.0 33.0L992.0 22Q992.0 14 1000.0 14Z" fill="#D99A30" style="animation-delay:0.65s"/><path d="M1086.0 14Q1094.0 14 1094.0 22L1094.0 41.0A13.0 13.0 0 0 0 1120.0 41.0L1120.0 22Q1120.0 14 1128.0 14Z" fill="#D99A30" style="animation-delay:0.74s"/><path d="M1201.0 14Q1209.0 14 1209.0 22L1209.0 29.0A18.0 18.0 0 0 0 1245.0 29.0L1245.0 22Q1245.0 14 1253.0 14Z" fill="#D99A30" style="animation-delay:1.16s"/><path d="M1346.0 14Q1354.0 14 1354.0 22L1354.0 56.0A9.0 9.0 0 0 0 1372.0 56.0L1372.0 22Q1372.0 14 1380.0 14Z" fill="#D99A30" style="animation-delay:1.17s"/></svg>
+<div class="cover">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Hair studio in South End, Charlotte</p>
+      <h1 id="h1">Color that grows out <em>beautifully.</em></h1>
+    </div>
+    <div class="side">
+      <p class="lede">Lived-in blondes, glossy brunettes and cuts that still look good in week eight. Five stylists, one sunny studio, and a free consult before any color.</p>
+      <div class="ctas">
+        <a class="btn" href="#book" data-book="">Book your appointment <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn ghost" href="#team">Meet the team</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Services: glass price cards over silk -->
+<style>
+.services{background:var(--ink);color:var(--paper);padding:clamp(64px,9vw,120px) 0;overflow:hidden;isolation:isolate}
+.services .silk{position:absolute;inset:0;width:100%;height:100%;z-index:0;touch-action:pan-y}
+.services .kicker{color:var(--honey-2)}
+.svc-head{display:grid;gap:18px;margin-bottom:26px}
+.tiers{display:inline-flex;background:rgba(252,248,242,.08);border:1px solid rgba(252,248,242,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:5px;position:relative;width:max-content;max-width:100%}
+.tiers button{position:relative;z-index:1;min-height:44px;padding:0 18px;border:0;background:transparent;font:600 .95rem var(--sans);color:#E9DDCB;cursor:pointer;border-radius:999px;transition:color .3s}
+.tiers button[aria-pressed=true]{color:var(--ink)}
+.tiers .pill{position:absolute;top:5px;bottom:5px;left:5px;border-radius:999px;background:var(--honey);transition:transform .45s var(--ease),width .45s var(--ease)}
+.tier-note{font-size:.86rem;color:#CDBFAE;margin-top:10px;min-height:1.5em}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.glass{position:relative;background:rgba(252,248,242,.07);border:1px solid rgba(252,248,242,.16);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-radius:22px;overflow:hidden}
+.glass::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(240px circle at var(--gx,-200px) var(--gy,-200px),rgba(243,213,154,.22),transparent 60%);transition:opacity .3s}
+.price{padding:16px 14px 14px;display:flex;flex-direction:column;min-height:168px;transition:transform .5s var(--ease),border-color .3s}
+.price:hover{border-color:rgba(243,213,154,.5)}
+.price h3{font-size:clamp(1.08rem,3.4vw,1.35rem);line-height:1.1}
+.price .d{font-size:.78rem;color:#CDBFAE;margin-top:6px;line-height:1.35}
+.price .amt{margin-top:auto;padding-top:12px;font-family:var(--serif);font-variation-settings:"opsz" 144,"SOFT" 100;font-weight:400;font-size:clamp(2.4rem,10vw,3.6rem);line-height:.9;letter-spacing:-.03em;color:var(--honey-2)}
+.price .amt small{display:block;font:600 .7rem/1 var(--sans);letter-spacing:0;color:#CDBFAE;margin-bottom:6px}
+.price .amt.consult{font-size:clamp(1.5rem,5.6vw,2rem);font-style:italic;font-weight:300;line-height:1}
+.price.feat{background:rgba(217,154,48,.16);border-color:rgba(243,213,154,.35)}
+.svc-foot{margin-top:16px;font-size:.84rem;color:#CDBFAE}
+.svc-foot b{color:var(--paper)}
+@media(min-width:960px){.svc-head{grid-template-columns:1fr auto;align-items:end}.prices{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.price{padding:24px 24px 22px;min-height:220px}}
+</style>
+<section class="services" id="services" aria-labelledby="svc-t">
+  <canvas class="silk" id="silk2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="svc-head">
+      <div class="rise"><p class="kicker">Services &amp; prices</p><h2 id="svc-t">Pick the look. <em>Then pick your stylist.</em></h2></div>
+      <div>
+        <div class="tiers" role="group" aria-label="Show prices for stylist level" id="tiers">
+          <span class="pill" aria-hidden="true"></span>
+          <button type="button" aria-pressed="true">Stylist</button>
+          <button type="button" aria-pressed="false">Senior</button>
+          <button type="button" aria-pressed="false">Master</button>
+        </div>
+        <p class="tier-note" id="tierNote" aria-live="polite">Stylist: newer to the chair, the friendliest prices.</p>
+      </div>
+    </div>
+    <div class="prices">
+      <article class="glass price feat"><h3>Highlights &amp; balayage</h3><p class="d">Hand-painted, toned to your skin</p><p class="amt"><small>from</small><span class="v" data-p="210,250,295">$210</span></p></article>
+      <article class="glass price"><h3>Root color</h3><p class="d">Gray coverage + gloss on the ends</p><p class="amt"><small>from</small><span class="v" data-p="95,115,135">$95</span></p></article>
+      <article class="glass price"><h3>Haircut &amp; finish</h3><p class="d">Wash, cut and a finish you can redo</p><p class="amt"><small>from</small><span class="v" data-p="65,80,95">$65</span></p></article>
+      <article class="glass price"><h3>Blowout</h3><p class="d">Smooth and bouncy for a big day</p><p class="amt"><small>from</small><span class="v" data-p="50,60,70">$50</span></p></article>
+      <article class="glass price"><h3>Hydration treatment</h3><p class="d">Deep moisture mask under steam</p><p class="amt"><small>from</small><span class="v" data-p="45,55,65">$45</span></p></article>
+      <article class="glass price"><h3>Color correction</h3><p class="d">We look first, then plan it in writing</p><p class="amt consult"><small>price</small>by free consult</p></article>
+    </div>
+    <p class="svc-foot"><b>Free consult</b> before any color · <b>24-hour</b> cancellation policy · Final price depends on length and color history.</p>
+  </div>
+</section>
+
+<!-- Team: photo cards with glass panels -->
+<style>
+.team{padding:clamp(64px,9vw,120px) 0 clamp(48px,7vw,90px);overflow-x:clip}
+.team-head{display:grid;gap:16px;margin-bottom:24px}
+.owner{display:flex;gap:14px;align-items:center;max-width:560px}
+.owner img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 3px var(--cream),0 0 0 4.5px var(--honey)}
+.owner q{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.05rem,3.2vw,1.25rem);line-height:1.25;quotes:"“" "”"}
+.owner p{font-size:.78rem;color:var(--ink-2);margin-top:4px}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(72%,300px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px var(--gut) 14px;margin-inline:calc(var(--gut)*-1);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.card{scroll-snap-align:start;position:relative;aspect-ratio:3/4.2;border-radius:24px;overflow:hidden;background:var(--honey-soft);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.card:hover{box-shadow:0 30px 50px -30px rgba(94,63,39,.8)}
+.card img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;transition:transform .9s var(--ease);will-change:transform}
+.card:hover img{transform:scale(1.05)}
+.card .panel{position:absolute;left:8px;right:8px;bottom:8px;padding:12px 12px 12px 14px;border-radius:18px;background:rgba(30,25,21,.32);border:1px solid rgba(252,248,242,.28);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);color:var(--paper);display:grid;grid-template-columns:minmax(0,1fr);gap:1px}
+.card .lvl{font-size:.68rem;font-weight:700;color:var(--honey-soft);grid-column:1}
+.card h3{font-size:1.45rem;grid-column:1}
+.card .spec{font-family:var(--serif);font-style:italic;font-weight:300;font-size:.95rem;grid-column:1;color:#F1E6D6}
+.card .go{grid-column:1/-1;margin-top:10px;min-height:42px;border-radius:999px;background:var(--honey);color:var(--ink);display:flex;align-items:center;justify-content:center;font:700 .86rem var(--sans);text-decoration:none;transition:transform .35s var(--ease),background .3s}
+.card .go:hover{transform:translateY(-2px);background:var(--honey-2)}
+.card .tag{position:absolute;top:12px;left:12px;font-size:.7rem;font-weight:700;padding:6px 10px;border-radius:999px;background:rgba(252,248,242,.3);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(252,248,242,.4);color:var(--paper)}
+@media(min-width:1040px){.team-head{grid-template-columns:1fr auto;align-items:end}.rail{grid-auto-flow:row;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;margin:0;padding:0;gap:14px}.card:nth-child(even){margin-top:40px}}
+</style>
+<section class="team" id="team" aria-labelledby="team-t">
+  <div class="wrap">
+    <div class="team-head">
+      <div class="rise"><p class="kicker">Our team</p><h2 id="team-t">You come back for <em>a person.</em></h2></div>
+      <div class="owner rise"><img src="images/danielle.webp" width="700" height="875" alt="Danielle Brooks, the owner"><div><q>I opened Honey &amp; Oak so nobody leaves with color they didn't ask for.</q><p>Danielle Brooks · owner &amp; colorist for 14 years · open since 2019</p></div></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Stylists, scroll sideways">
+      <article class="card"><img src="images/danielle.webp" width="700" height="875" alt="Danielle, smiling, with a blonde bob"><span class="tag">Owner</span><div class="panel"><span class="lvl">Master</span><h3>Danielle</h3><span class="spec">Blondes &amp; correction</span><a class="go" href="#book" data-book="Danielle">Book with Danielle</a></div></article>
+      <article class="card"><img src="images/maya.webp" width="700" height="875" alt="Maya, smiling, with long dark wavy hair"><div class="panel"><span class="lvl">Master</span><h3>Maya</h3><span class="spec">Lived-in brunette</span><a class="go" href="#book" data-book="Maya">Book with Maya</a></div></article>
+      <article class="card"><img src="images/keisha.webp" width="700" height="875" alt="Keisha, with long defined dark curls"><div class="panel"><span class="lvl">Senior</span><h3>Keisha</h3><span class="spec">Curls &amp; coils</span><a class="go" href="#book" data-book="Keisha">Book with Keisha</a></div></article>
+      <article class="card"><img src="images/lauren.webp" width="700" height="875" alt="Lauren, with shoulder-length bronde waves"><div class="panel"><span class="lvl">Senior</span><h3>Lauren</h3><span class="spec">Precision cuts</span><a class="go" href="#book" data-book="Lauren">Book with Lauren</a></div></article>
+      <article class="card"><img src="images/sofia.webp" width="700" height="875" alt="Sofia, with voluminous curly hair and round glasses"><div class="panel"><span class="lvl">Stylist</span><h3>Sofia</h3><span class="spec">Blowouts &amp; glosses</span><a class="go" href="#book" data-book="Sofia">Book with Sofia</a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Lookbook: one large frame at a time -->
+<style>
+.gallery{background:var(--paper);padding:clamp(64px,9vw,120px) 0;overflow:hidden}
+.gal-head{display:grid;gap:14px;margin-bottom:18px}
+.tabs{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(var(--gut)*-1);padding:0 var(--gut)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;background:none;border:0;padding:10px 0;min-height:44px;font:600 .95rem var(--sans);color:var(--ink-2);cursor:pointer;position:relative}
+.tabs button::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;background:var(--honey);transform:scaleX(0);transition:transform .4s var(--ease)}
+.tabs button[aria-pressed=true]{color:var(--ink)}.tabs button[aria-pressed=true]::after{transform:none}
+.flow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px var(--gut) 10px;margin-inline:calc(var(--gut)*-1);scrollbar-width:none}
+.flow::-webkit-scrollbar{display:none}
+.look{flex:0 0 min(78%,420px);scroll-snap-align:center;margin:0;transition:transform .5s var(--ease),opacity .5s}
+.look .frame{aspect-ratio:4/5;border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--honey-soft)}
+.look img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform .2s linear;will-change:transform}
+.look figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 6px 0}
+.look figcaption b{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.1}
+.look figcaption span{font-size:.78rem;color:var(--honey-ink);font-weight:700;white-space:nowrap}
+.flow-ctl{display:none}
+.quote{margin:34px auto 0;max-width:760px;text-align:center}
+.quote blockquote{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(1.4rem,4.4vw,2.2rem);line-height:1.2;min-height:3.6em;transition:opacity .5s}
+.quote figcaption{font-size:.82rem;color:var(--ink-2);margin-top:10px}
+.quote .sample{display:inline-block;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;border:1.5px dashed var(--oak-2);color:var(--oak);margin-bottom:14px}
+.dots{display:flex;justify-content:center;gap:6px;margin-top:12px}
+.dots button{width:28px;height:28px;border:0;background:none;cursor:pointer;display:grid;place-items:center;padding:0}
+.dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line);transition:background .3s,width .3s}
+.dots button[aria-pressed=true]::before{background:var(--honey);width:20px;border-radius:4px}
+@media(min-width:960px){.gal-head{grid-template-columns:1fr auto;align-items:end}.tabs{margin:0;padding:0}.look{flex-basis:30%}.flow{padding-inline:calc((100vw - min(1240px,100vw))/2 + var(--gut))}.flow-ctl{display:flex;gap:10px;justify-content:flex-end;margin-top:10px}.flow-ctl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:none;cursor:pointer;display:grid;place-items:center}.flow-ctl button:hover{background:var(--ink);color:var(--paper)}}
+</style>
+<section class="gallery" id="gallery" aria-labelledby="gal-t">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="rise"><p class="kicker">Recent work</p><h2 id="gal-t">The <em>lookbook.</em></h2></div>
+      <div class="tabs" role="group" aria-label="Filter lookbook by service" id="tabs">
+        <button type="button" aria-pressed="true" data-f="all">All</button>
+        <button type="button" aria-pressed="false" data-f="blonde">Blonde</button>
+        <button type="button" aria-pressed="false" data-f="brunette">Brunette</button>
+        <button type="button" aria-pressed="false" data-f="curls">Curls</button>
+        <button type="button" aria-pressed="false" data-f="correction">Color correction</button>
+      </div>
+    </div>
+    <div class="flow" id="flow">
+      <figure class="look" data-c="blonde"><div class="frame"><img src="images/g_blonde1.webp" width="700" height="933" alt="Honey blonde balayage being set in big curls"></div><figcaption><b>Honey ribbons</b><span>Blonde · Danielle</span></figcaption></figure>
+      <figure class="look" data-c="brunette"><div class="frame"><img src="images/g_brun2.webp" width="700" height="875" alt="Soft brown waves framing a face"></div><figcaption><b>Soft chestnut</b><span>Brunette · Maya</span></figcaption></figure>
+      <figure class="look" data-c="curls"><div class="frame"><img src="images/g_curl2.webp" width="700" height="933" alt="Voluminous natural curls in warm light"></div><figcaption><b>Shape &amp; shine</b><span>Curls · Keisha</span></figcaption></figure>
+      <figure class="look" data-c="correction"><div class="frame"><img src="images/svc.webp" width="900" height="1200" alt="Long copper curls being finished with a curling iron"></div><figcaption><b>Brassy to copper</b><span>Correction · Danielle</span></figcaption></figure>
+      <figure class="look" data-c="brunette"><div class="frame"><img src="images/g_brun1.webp" width="700" height="933" alt="Back view of long, glossy dark brown hair"></div><figcaption><b>Espresso gloss</b><span>Brunette · Maya</span></figcaption></figure>
+      <figure class="look" data-c="curls"><div class="frame"><img src="images/g_curl1.webp" width="700" height="875" alt="Short curls with golden tips"></div><figcaption><b>Golden coils</b><span>Curls · Keisha</span></figcaption></figure>
+    </div>
+    <div class="flow-ctl"><button type="button" id="fPrev" aria-label="Previous look"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H6m5-6-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" id="fNext" aria-label="Next look"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13m-5-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+    <figure class="quote">
+      <span class="sample">Sample reviews</span>
+      <blockquote id="qText">“Danielle fixed two years of box dye in two visits. I cried a little. Good tears.”</blockquote>
+      <figcaption id="qWho">Renee T. · Color correction</figcaption>
+      <div class="dots" id="dots" role="group" aria-label="Choose a review"><button type="button" aria-pressed="true" aria-label="Review 1"></button><button type="button" aria-pressed="false" aria-label="Review 2"></button><button type="button" aria-pressed="false" aria-label="Review 3"></button></div>
+    </figure>
+  </div>
+</section>
+
+<!-- First visit: a strand that draws as you scroll + FAQ -->
+<style>
+.newc{padding:clamp(64px,9vw,120px) 0}
+.newc .grid{display:grid;gap:40px}
+.track{position:relative;padding-left:44px;margin-top:24px}
+.track svg{position:absolute;left:4px;top:4px;width:28px;height:calc(100% - 8px)}
+.track path{fill:none;stroke-linecap:round}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.steps li{position:relative;opacity:.35;transition:opacity .6s}
+.steps li::before{content:"";position:absolute;left:-36px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cream);box-shadow:inset 0 0 0 1.5px var(--honey);transition:background .4s,box-shadow .4s}
+.steps li.on{opacity:1}.steps li.on::before{background:var(--honey);box-shadow:0 0 0 6px rgba(217,154,48,.2)}
+.steps h3{font-size:1.4rem}
+.steps p{color:var(--ink-2);font-size:.93rem;max-width:40ch}
+.steps .when{font-size:.74rem;font-weight:700;color:var(--honey-ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1.5px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;font-family:var(--serif);font-size:clamp(1.1rem,3.2vw,1.3rem);line-height:1.25}
+.faq summary::-webkit-details-marker{display:none}
+.faq .pm{flex:none;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--ink);position:relative;transition:background .25s,transform .4s var(--ease)}
+.faq .pm::before,.faq .pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.faq .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.faq details[open] .pm{background:var(--ink);color:var(--paper)}
+.faq details[open] .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.faq summary:hover .pm{transform:rotate(90deg)}
+.faq details p{padding:0 0 18px;color:var(--ink-2);font-size:.95rem}
+@media(min-width:960px){.newc .grid{grid-template-columns:1fr 1fr;gap:90px}}
+</style>
+<section class="newc" id="new" aria-labelledby="new-t">
+  <div class="wrap grid">
+    <div>
+      <div class="rise"><p class="kicker">New client? Start here</p><h2 id="new-t">Your first visit, <em>step by step.</em></h2></div>
+      <div class="track" id="track">
+        <svg viewBox="0 0 28 400" preserveAspectRatio="none" aria-hidden="true" id="lock"></svg>
+        <ol class="steps" id="steps">
+          <li><span class="when">A few days before</span><h3>Free consult</h3><p>15 minutes, in person or by video. Bring photos you love and the ones you don't.</p></li>
+          <li><span class="when">Online, anytime</span><h3>Book your stylist</h3><p>Pick her and the service. A text reminder comes 48 hours before.</p></li>
+          <li><span class="when">The day of</span><h3>Settle in</h3><p>Come with dry hair. Coffee or tea while we strand-test and recheck the plan.</p></li>
+          <li><span class="when">After</span><h3>Keep it lovely</h3><p>A short care routine. Toner dull at week six? Text us for a gloss.</p></li>
+        </ol>
+      </div>
+    </div>
+    <div class="faq" id="faq">
+      <h3 style="font-size:1.7rem;margin-bottom:14px" class="rise">Good to <em>know.</em></h3>
+      <details><summary>Why are prices “from”?<span class="pm" aria-hidden="true"></span></summary><p>Long or very thick hair takes more product and time. Your stylist confirms the price before starting.</p></details>
+      <details><summary>What if I need to cancel?<span class="pm" aria-hidden="true"></span></summary><p>Free up to 24 hours ahead. Later cancellations and no-shows are charged 50% of the service.</p></details>
+      <details><summary>Stylist, Senior or Master?<span class="pm" aria-hidden="true"></span></summary><p>Experience and demand. All levels are trained in-house; Masters take the most complex color work.</p></details>
+      <details><summary>Dark to blonde in one visit?<span class="pm" aria-hidden="true"></span></summary><p>Sometimes. Often it's two or three visits to keep your hair healthy. We'll plan it together at your free consult.</p></details>
+      <details><summary>Do you work with curls?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Keisha specializes in curls and coils, and every product we use is chosen for all textures.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Visit + join + footer, one block -->
+<style>
+.visit{background:var(--oak);color:var(--paper);padding:clamp(64px,9vw,110px) 0 30px;position:relative;overflow:hidden}
+.visit::before{content:"";position:absolute;inset:0;opacity:.22;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .09' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .12 0 0 0 0 .06 0 0 0 1.4 -.35'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23w)'/%3E%3C/svg%3E");pointer-events:none}
+.visit .kicker{color:var(--honey-2)}
+.vgrid{display:grid;gap:28px;margin-top:22px}
+.vgrid h3{font:700 .85rem var(--sans);color:var(--honey-2);margin-bottom:8px;letter-spacing:0}
+.vgrid address{font-style:normal;font-family:var(--serif);font-size:1.35rem;line-height:1.3}
+.vgrid .small{font-size:.86rem;color:#D9C6AE;margin-top:6px}
+.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 20px;font-size:.95rem}
+.hours dt{color:#D9C6AE}.hours dd{margin:0}
+.vgrid ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.vgrid a{text-decoration:none;overflow-wrap:anywhere}.vgrid a:hover{color:var(--honey-2)}
+.hire{margin-top:34px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;background:var(--honey);color:var(--ink);border-radius:24px;padding:18px 20px}
+.hire p{font-family:var(--serif);font-size:1.3rem;line-height:1.15;flex:1 1 260px}
+.hire p small{display:block;font:500 .85rem/1.4 var(--sans);margin-top:4px}
+.hire .btn{white-space:normal;text-align:center}
+.mark{font-family:var(--serif);font-variation-settings:"opsz" 144,"SOFT" 100;font-weight:500;color:var(--honey);font-size:clamp(3.2rem,15vw,13.5rem);line-height:.85;letter-spacing:-.045em;margin:46px 0 0;white-space:nowrap;position:relative}
+.mark i{font-weight:300}
+.base{margin-top:22px;padding-top:18px;border-top:1px solid rgba(252,248,242,.18);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:.8rem;color:#D9C6AE}
+.base a{color:var(--honey-2)}
+@media(min-width:760px){.vgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<footer class="visit" id="visit" aria-labelledby="visit-t">
+  <div class="wrap">
+    <p class="kicker">Visit &amp; contact</p>
+    <h2 id="visit-t">Find us in <em>South End.</em></h2>
+    <div class="vgrid">
+      <div><h3>Address</h3><address>2214 Hawthorne Mill Way, Suite 110<br>Charlotte, NC 28203</address><p class="small">Two blocks from the Rail Trail · free parking behind the building</p></div>
+      <div><h3>Hours</h3><dl class="hours"><dt>Tue – Thu</dt><dd>10 am – 8 pm</dd><dt>Friday</dt><dd>9 am – 6 pm</dd><dt>Saturday</dt><dd>8 am – 4 pm</dd><dt>Sun – Mon</dt><dd>Closed</dd></dl></div>
+      <div><h3>Say hi</h3><ul><li><a href="tel:+15555550123" data-demo="(555) 555-0123">(555) 555-0123</a></li><li><a href="mailto:hello@honeyandoak.example" data-demo="hello@honeyandoak.example">hello@honeyandoak.example</a></li><li><a href="#visit" data-demo="@honeyandoak.concept">Instagram @honeyandoak.concept</a></li></ul></div>
+    </div>
+    <div class="hire" id="join"><p>We're hiring stylists who love color.<small>Paid education, built-in clientele, Sundays &amp; Mondays off.</small></p><a class="btn" href="mailto:careers@honeyandoak.example" data-demo="careers@honeyandoak.example">Join our team</a></div>
+    <p class="mark" aria-hidden="true">Honey <i>&amp;</i> Oak</p>
+    <div class="base"><span>© 2026 Honey &amp; Oak Hair Studio (fictional) · Photos: Unsplash &amp; Pexels</span><span>Concept site designed by <a href="https://baristudiodesign.com" target="_blank" rel="noopener">Bari Studio</a></span></div>
+  </div>
+</footer>
+
+<style>
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:50;display:flex;gap:8px;padding:8px;background:rgba(30,25,21,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;box-shadow:0 16px 40px -16px rgba(0,0,0,.5)}
+.dock .btn{flex:1;min-height:50px;background:var(--honey);border-color:var(--honey);color:var(--ink);padding:0 16px}
+.dock .call{flex:none;width:50px;min-height:50px;border-radius:50%;display:grid;place-items:center;color:var(--paper);border:1.5px solid rgba(252,248,242,.3)}
+@media(min-width:960px){.dock{display:none}body{padding-bottom:0}}
+</style>
+<style>
+.bk{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center;background:rgba(30,25,21,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.bk.open{opacity:1;visibility:visible}
+.bk .box{width:min(560px,100%);max-height:92svh;overflow:auto;background:var(--paper);border-radius:28px 28px 0 0;padding:20px 20px calc(22px + env(safe-area-inset-bottom));transform:translateY(40px);transition:transform .45s var(--ease)}
+.bk.open .box{transform:none}
+.bk .hd{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:6px}
+.bk h2{font-size:1.9rem}
+.bk .x{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:none;cursor:pointer;flex:none;font-size:1.2rem}
+.bk .demo{font-size:.76rem;color:var(--honey-ink);font-weight:700;margin-bottom:14px}
+.bk h4{font:700 .8rem var(--sans);margin:16px 0 8px;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:600 .86rem var(--sans);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.chips button:hover{border-color:var(--honey)}
+.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chips button:disabled{opacity:.35;cursor:not-allowed}
+.bk .sum{margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:var(--cream)}
+.bk .sum b{font-family:var(--serif);font-weight:400;font-size:1.8rem;color:var(--honey-ink);white-space:nowrap}
+.bk .sum span{font-size:.86rem;color:var(--ink-2)}
+.bk .go{width:100%;margin-top:12px}
+.bk .go:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.bk .done{text-align:center;padding:20px 4px 8px}
+.bk .done h3{font-size:2rem;margin-bottom:8px}.bk .done p{color:var(--ink-2)}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));z-index:90;transform:translate(-50%,20px);opacity:0;visibility:hidden;transition:.35s var(--ease);background:var(--ink);color:var(--paper);border-radius:18px;padding:12px 12px 12px 16px;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100% - 24px);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.toast p{font-size:.86rem;line-height:1.35}.toast p b{display:block;font-size:1rem;color:var(--honey-2)}
+.toast button{min-height:40px;padding:0 14px;border-radius:999px;border:0;background:var(--honey);font:700 .82rem var(--sans);cursor:pointer;flex:none}
+@media(min-width:700px){.bk{align-items:center}.bk .box{border-radius:28px}.toast{bottom:28px}}
+</style>
+<div class="bk" id="bk" role="dialog" aria-modal="true" aria-labelledby="bk-t">
+  <div class="box">
+    <div id="bkForm">
+      <div class="hd"><h2 id="bk-t">Book your <em>appointment</em></h2><button class="x" type="button" data-close aria-label="Close">✕</button></div>
+      <p class="demo">Demo booking for this concept site. In a real site this step is your booking app.</p>
+      <h4>Service</h4><div class="chips" id="bkSvc"></div>
+      <h4>Stylist</h4><div class="chips" id="bkSty"></div>
+      <h4>Day</h4><div class="chips" id="bkDay"></div>
+      <h4>Time</h4><div class="chips" id="bkTime"></div>
+      <div class="sum"><span id="bkSum">Pick a service to see the price</span><b id="bkPrice">—</b></div>
+      <button class="btn go" type="button" id="bkGo" disabled>Request appointment</button>
+    </div>
+    <div class="done" id="bkDone" hidden><h3>You're <em>booked.</em></h3><p id="bkDoneTxt"></p><p style="font-size:.8rem;margin-top:10px">This is a demo, so no real appointment was made.</p><button class="btn go" type="button" data-close>Done</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><p id="toastTxt"></p><button type="button" id="toastCopy">Copy</button></div>
+<div class="dock" aria-label="Quick actions">
+  <a class="btn" href="#book" data-book="">Book your appointment</a>
+  <a class="call" href="tel:+15555550123" data-demo="(555) 555-0123" aria-label="Call (555) 555-0123"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
+</div>
+
+<script>
+{
+  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+  document.documentElement.classList.add('js');
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+
+  /* menu */
+  const sheet=$('#sheet'),openB=$('#menuOpen'),closeB=$('#menuClose');
+  const setMenu=o=>{sheet.classList.toggle('open',o);openB.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?closeB:openB).focus()};
+  openB.addEventListener('click',()=>setMenu(true));closeB.addEventListener('click',()=>setMenu(false));
+  $$('#sheet a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('open'))setMenu(false)});
+
+
+  /* demo booking sheet */
+  const SV=[['Highlights & balayage',[210,250,295]],['Root color',[95,115,135]],['Haircut & finish',[65,80,95]],['Blowout',[50,60,70]],['Hydration treatment',[45,55,65]],['Color correction',null]];
+  const ST=[['First available',0],['Danielle',2],['Maya',2],['Keisha',1],['Lauren',1],['Sofia',0]];
+  const bk=$('#bk'),sel={s:null,p:0,d:null,t:null};let lastFocus;
+  const chips=(box,items,key,fmt)=>{box.innerHTML='';items.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.textContent=fmt?fmt(it):it[0];
+    if(it.off)b.disabled=true;b.setAttribute('aria-pressed',sel[key]===i);b.addEventListener('click',()=>{sel[key]=i;[...box.children].forEach((c,j)=>c.setAttribute('aria-pressed',j===i));upd()});box.appendChild(b)})};
+  const days=[];{const d=new Date();for(let i=1;days.length<7;i++){const x=new Date(d);x.setDate(d.getDate()+i);const w=x.getDay();days.push({0:x.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),off:w===0||w===1})}}
+  const times=['9:00 am','10:30 am','12:00 pm','1:30 pm','3:00 pm','4:30 pm','6:00 pm'].map(t=>[t]);
+  const upd=()=>{const s=SV[sel.s],p=ST[sel.p];
+    $('#bkPrice').textContent=!s?'—':s[1]?'$'+s[1][p[1]]:'Free consult';
+    $('#bkSum').textContent=s?`${s[0]} with ${p[0]}${s[1]?' · from':''}`:'Pick a service to see the price';
+    $('#bkGo').disabled=!(s&&sel.d!=null&&sel.t!=null)};
+  const openBk=who=>{lastFocus=document.activeElement;sel.s=null;sel.d=null;sel.t=null;sel.p=Math.max(0,ST.findIndex(x=>x[0]===who));
+    chips($('#bkSvc'),SV,'s');chips($('#bkSty'),ST,'p');chips($('#bkDay'),days,'d');chips($('#bkTime'),times,'t');
+    $('#bkForm').hidden=false;$('#bkDone').hidden=true;upd();bk.classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>bk.querySelector('.x').focus(),50)};
+  const closeBk=()=>{bk.classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()};
+  $$('[data-book]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(sheet.classList.contains('open'))setMenu(false);openBk(a.dataset.book)}));
+  bk.addEventListener('click',e=>{if(e.target===bk||e.target.closest('[data-close]'))closeBk()});
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&bk.classList.contains('open'))closeBk()});
+  $('#bkGo').addEventListener('click',()=>{const s=SV[sel.s],p=ST[sel.p];$('#bkDoneTxt').textContent=`${s[0]} with ${p[0]}, ${days[sel.d][0]} at ${times[sel.t][0]}. We'll text a reminder 48 hours before.`;$('#bkForm').hidden=true;$('#bkDone').hidden=false});
+
+  /* fictional contact details: show them instead of opening an app */
+  const toast=$('#toast');let tt,tv='';
+  $$('[data-demo]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();tv=a.dataset.demo;$('#toastTxt').innerHTML='';const b=document.createElement('b');b.textContent=tv;$('#toastTxt').append(b,'Demo contact, this business is fictional');$('#toastCopy').textContent='Copy';toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),4500)}));
+  $('#toastCopy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(tv);$('#toastCopy').textContent='Copied'}catch(_){$('#toastCopy').textContent='Copy failed'}});
+
+  /* price tiers with a quick count */
+  const pill=$('#tiers .pill'),tb=$$('#tiers button');
+  const notes=['Stylist: newer to the chair, the friendliest prices.','Senior: 5+ years and a deep specialty.','Master: our most experienced artists, Danielle included.'];
+  const curB=()=>tb.find(b=>b.getAttribute('aria-pressed')==='true');
+  const movePill=b=>{pill.style.width=b.offsetWidth+'px';pill.style.transform=`translateX(${b.offsetLeft-5}px)`};
+  const count=(el,to)=>{const from=+el.textContent.replace(/\D/g,'');if(still||from===to){el.textContent='$'+to;return}
+    const t0=performance.now(),d=600;const st=n=>{const k=clamp((n-t0)/d,0,1),e=1-Math.pow(1-k,3);el.textContent='$'+Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+  tb.forEach((b,i)=>b.addEventListener('click',()=>{
+    tb.forEach((x,j)=>x.setAttribute('aria-pressed',j===i));movePill(b);$('#tierNote').textContent=notes[i];
+    $$('.prices .v').forEach(v=>count(v,+v.dataset.p.split(',')[i]));
+  }));
+  requestAnimationFrame(()=>movePill(tb[0]));
+  document.fonts&&document.fonts.ready.then(()=>movePill(curB()));
+
+  /* glass glare follows the pointer */
+  $$('.glass').forEach(g=>g.addEventListener('pointermove',e=>{const r=g.getBoundingClientRect();g.style.setProperty('--gx',e.clientX-r.left+'px');g.style.setProperty('--gy',e.clientY-r.top+'px')}));
+  if(fine&&!still)$$('.card,.price').forEach(el=>{
+    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      el.style.transform=`perspective(900px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-4px)`});
+    el.addEventListener('pointerleave',()=>el.style.transform='');
+  });
+
+  /* reviews */
+  const Q=[['“Danielle fixed two years of box dye in two visits. I cried a little. Good tears.”','Renee T. · Color correction'],['“First stylist who actually knows how to cut curls dry. Keisha is stuck with me now.”','Ashley M. · Curly cut'],['“My brunette still looks glossy at week ten. I\'ve stopped hiding my roots in photos.”','Caroline W. · Brunette color']];
+  const db=$$('#dots button'),qt=$('#qText'),qw=$('#qWho');let qi=0,qTimer;
+  const showQ=i=>{qi=i;db.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));qt.style.opacity=0;setTimeout(()=>{qt.textContent=Q[i][0];qw.textContent=Q[i][1];qt.style.opacity=1},still?0:300)};
+  db.forEach((b,i)=>b.addEventListener('click',()=>{showQ(i);clearInterval(qTimer)}));
+  if(!still)qTimer=setInterval(()=>showQ((qi+1)%3),6000);
+
+  /* lookbook filter + coverflow */
+  const flow=$('#flow'),looks=$$('.look');
+  $$('#tabs button').forEach(b=>b.addEventListener('click',()=>{
+    $$('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;
+    looks.forEach(l=>l.hidden=!(f==='all'||l.dataset.c===f));flow.scrollTo({left:0});coverflow();
+  }));
+  const coverflow=()=>{const r=flow.getBoundingClientRect(),c=r.left+r.width/2;
+    looks.forEach(l=>{if(l.hidden)return;const lr=l.getBoundingClientRect(),d=(lr.left+lr.width/2-c)/r.width;
+      if(!still&&innerWidth<960){l.style.transform=`scale(${1-Math.min(Math.abs(d),1)*.12})`;l.style.opacity=1-Math.min(Math.abs(d),1)*.45}else{l.style.transform='';l.style.opacity=''}
+      const img=l.querySelector('img');if(!still)img.style.transform=`scale(1.12) translateX(${clamp(-d*14,-8,8)}%)`})};
+  flow.addEventListener('scroll',()=>requestAnimationFrame(coverflow),{passive:true});
+  const step=d=>{const l=looks.find(x=>!x.hidden);flow.scrollBy({left:d*(l.offsetWidth+14),behavior:still?'auto':'smooth'})};
+  $('#fPrev').addEventListener('click',()=>step(-1));$('#fNext').addEventListener('click',()=>step(1));
+
+  /* reveals */
+  const rs=$$('.rise');
+  if(!still&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});rs.forEach(el=>io.observe(el))}
+  else rs.forEach(el=>el.classList.add('in'));
+  setTimeout(()=>rs.forEach(el=>el.classList.add('in')),4000);
+
+  /* the page strand + the first-visit lock of hair */
+  const main=$('#main'),svg=$('#strand'),lock=$('#lock'),track=$('#track'),steps=$$('#steps li');let paths=[],lens=[],lp=[],ll=[];
+  const svcTop=()=>$('#services').offsetTop+$('#services').offsetHeight-40;
+  const buildStrand=()=>{
+    const W=main.clientWidth,H=main.scrollHeight,start=svcTop();
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+    const seg=Math.max(520,innerHeight*.9),pts=[];let y=start,i=0;
+    while(y<H+seg){pts.push([i%2?W*.06:W*.94,y]);y+=seg;i++}
+    const mk=off=>{let d=`M${pts[0][0]+off} ${pts[0][1]}`;for(let k=1;k<pts.length;k++){const[a,b]=pts[k-1],[c,e]=pts[k];d+=`C${a+off} ${b+seg*.55} ${c+off} ${e-seg*.55} ${c+off} ${e}`}return d};
+    svg.innerHTML=[[0,1.5,.5],[6,1,.38],[-5,.8,.3],[11,.6,.22]].map(([o,w,a])=>`<path d="${mk(o)}" stroke="#D99A30" stroke-width="${w}" opacity="${innerWidth<700?a*.6:a}"/>`).join('');
+    paths=[...svg.querySelectorAll('path')];lens=paths.map(p=>p.getTotalLength());
+    const h=400;lock.innerHTML=[[14,1.6,.9],[11,1,.6],[17,.8,.5],[8,.6,.35],[20,.6,.35]].map(([x,w,a],k)=>`<path d="M${x} 0C${x-8+k} 80 ${x+8-k} 150 ${x} 200S${x-7} 330 ${x} ${h}" stroke="#D99A30" stroke-width="${w}" opacity="${a}" vector-effect="non-scaling-stroke"/>`).join('');
+    lp=[...lock.querySelectorAll('path')];ll=lp.map(p=>p.getTotalLength());
+    [...paths,...lp].forEach((p,k)=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=still?0:L});
+  };
+
+  /* scroll-linked motion */
+  const word=$('#word'),model=$('#model'),top=$('#top'),cards=$$('.card img');
+  let queued=false;
+  const frame=()=>{queued=false;const y=scrollY;top.classList.toggle('scrolled',y>10);
+    if(still){steps.forEach(s=>s.classList.add('on'));return}
+    if(y<innerHeight*1.2){word.style.transform=`translateY(${y*.3}px)`;model.style.transform=`translateX(-50%) scale(${1-Math.min(y,600)/6000})`}
+    const st=svcTop(),H=main.scrollHeight,p=clamp((y+innerHeight*.75-st)/(H-st),0,1);
+    paths.forEach((pa,k)=>pa.style.strokeDashoffset=lens[k]*(1-p));
+    const r=track.getBoundingClientRect(),pt=clamp((innerHeight*.7-r.top)/r.height,0,1);
+    lp.forEach((pa,k)=>pa.style.strokeDashoffset=ll[k]*(1-pt));
+    steps.forEach(s=>s.classList.toggle('on',s.offsetTop<=pt*track.clientHeight));
+    cards.forEach(im=>{const b=im.parentElement.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;const q=(b.top+b.height/2)/innerHeight-.5;im.style.translate=`0 ${q*-6}%`});
+  };
+  const req=()=>{if(!queued){queued=true;requestAnimationFrame(frame)}};
+  addEventListener('scroll',req,{passive:true});
+  addEventListener('resize',()=>{buildStrand();movePill(curB());coverflow();req()});
+  addEventListener('load',()=>{buildStrand();req()});
+  buildStrand();frame();coverflow();
+
+  /* silk: hair strands that part around a finger or cursor */
+  const silk=(cv,host,opt)=>{
+    const cx=cv.getContext('2d');let W,H,strands=[],mx=-999,my=-999,run=false,t=Math.random()*9;const P=22;
+    const setup=()=>{const dpr=Math.min(devicePixelRatio||1,2);W=host.clientWidth;H=host.clientHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+      const n=innerWidth<700?opt.n[0]:opt.n[1];
+      strands=Array.from({length:n},(_,i)=>({y0:H*(opt.y0+opt.span*i/n)+Math.random()*12,amp:10+Math.random()*opt.amp,ph:Math.random()*6.3,k:.003+Math.random()*.004,w:.5+Math.random()*1.1,a:opt.a[0]+Math.random()*opt.a[1],c:opt.c[Math.random()*opt.c.length|0],off:new Float32Array(P+1),vel:new Float32Array(P+1)}))};
+    const draw=()=>{cx.clearRect(0,0,W,H);const R=150,R2=R*R;
+      for(const s of strands){const ys=[];
+        for(let j=0;j<=P;j++){const x=-40+(W+80)*j/P,yb=s.y0+Math.sin(x*s.k+s.ph+t*.6)*s.amp+(x/W)*-H*opt.slope;
+          const dx=x-mx,dy=yb+s.off[j]-my,d2=dx*dx+dy*dy;
+          if(d2<R2*3)s.vel[j]+=(dy>=0?1:-1)*Math.exp(-d2/R2)*2.2;
+          s.vel[j]+=-s.off[j]*.035;s.vel[j]*=.9;ys.push([x,yb])}
+        for(let j=0;j<=P;j++)s.off[j]+=s.vel[j];
+        for(let j=1;j<P;j++)s.off[j]=s.off[j]*.6+(s.off[j-1]+s.off[j+1])*.2;
+        cx.beginPath();cx.moveTo(ys[0][0],ys[0][1]+s.off[0]);
+        for(let j=1;j<P;j++){const x=ys[j][0],y=ys[j][1]+s.off[j];cx.quadraticCurveTo(x,y,(x+ys[j+1][0])/2,(y+ys[j+1][1]+s.off[j+1])/2)}
+        cx.lineTo(ys[P][0],ys[P][1]+s.off[P]);cx.strokeStyle=`rgba(${s.c},${s.a})`;cx.lineWidth=s.w;cx.stroke()}};
+    const loop=()=>{if(!run)return;t+=.016;draw();requestAnimationFrame(loop)};
+    const pos=e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;opt.onTouch&&opt.onTouch()};
+    host.addEventListener('pointermove',pos);host.addEventListener('pointerdown',pos);host.addEventListener('pointerleave',()=>{mx=my=-999});
+    setup();
+    if(still)draw();else new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run){run=true;loop()}else if(!v)run=false}).observe(host);
+    let lw=innerWidth;addEventListener('resize',()=>{if(Math.abs(innerWidth-lw)>40||host.clientHeight!==H){lw=innerWidth;setup();if(still)draw()}});
+  };
+  const hint=$('#hint');if(fine)hint.textContent='Run your cursor through it';
+  silk($('#silk'),$('#stage'),{n:[34,62],y0:.1,span:.85,amp:26,slope:.18,a:[innerWidth<700?.3:.18,.34],c:['252,240,214','246,214,150'],onTouch:()=>hint.style.opacity=0});
+  silk($('#silk2'),$('#services'),{n:[40,70],y0:.02,span:.96,amp:34,slope:.1,a:[.12,.3],c:['217,154,48','232,180,85','243,213,154']});
+}
+
+</script>
+</body>
+</html>

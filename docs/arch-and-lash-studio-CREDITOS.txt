@@ -1,0 +1,16 @@
+Arch & Lash Studio — concept site by Bari Studio (negócio fictício)
+
+index.html é autossuficiente: todas as fotos já estão embutidas.
+A pasta "fotos" traz as mesmas imagens separadas, caso queira trocar ou reusar.
+
+Fotos (Unsplash, licença gratuita):
+- hero-volume-lashes.jpg — Samela Carvalho
+- visit-eye-brow.jpg — Milky Way Lashes
+- about-lash-artist.jpg — Cipriano Bala
+- story-1.jpg (Classic) — Reece van der Merwe
+- story-2.jpg (Hybrid) — JR Clavant
+- story-3.jpg (Volume) — Aleks
+- story-4.jpg (Lamination) — kt Leung
+- story-5.jpg (Lash lift) — Kimia Khoubani
+
+Fontes: Cormorant Garamond e Jost (Google Fonts, carregadas online).

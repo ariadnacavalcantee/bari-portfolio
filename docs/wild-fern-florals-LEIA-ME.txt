@@ -1,0 +1,19 @@
+WILD FERN FLORALS · site de exemplo (Bari Studio)
+
+O QUE TEM AQUI
+- index.html  -> a página (HTML, CSS e JavaScript juntos)
+- images/     -> as 14 fotos em .webp (flores recortadas e fotos)
+
+COMO PUBLICAR
+1. Suba a pasta inteira (index.html + pasta images) do jeito que está.
+   Funciona em Netlify (arrastar e soltar a pasta), Vercel, GitHub Pages
+   ou qualquer hospedagem comum.
+2. Não renomeie a pasta "images" nem os arquivos dentro dela.
+3. As fontes vêm do Google Fonts, então a página precisa de internet para abrir com as fontes certas.
+
+ALTERNATIVA DE 1 ARQUIVO
+- O arquivo wild-fern-florals.html (enviado antes) já tem as fotos dentro dele.
+  Ele funciona sozinho, mas é mais pesado (~0,8 MB). Para site no ar, prefira esta pasta.
+
+FOTOS
+- Unsplash (unsplash.com/license), uso gratuito. Troque pelas fotos da cliente antes de lançar.

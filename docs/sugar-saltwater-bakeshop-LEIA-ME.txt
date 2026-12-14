@@ -1,0 +1,22 @@
+SUGAR & SALTWATER BAKESHOP · site de exemplo (Bari Studio)
+
+O QUE TEM AQUI
+- index.html  -> a página (HTML, CSS e JavaScript juntos, sem bibliotecas)
+- images/     -> as 25 imagens em .webp (fatias e bolos recortados, renda, sombra de palmeira e fotos)
+
+COMO PUBLICAR
+1. Suba a pasta inteira (index.html + pasta images) do jeito que está.
+   Funciona em Netlify (arrastar e soltar a pasta), Vercel, GitHub Pages
+   ou qualquer hospedagem comum.
+2. Não renomeie a pasta "images" nem os arquivos dentro dela.
+3. As fontes (Fraunces, DM Sans e Homemade Apple) vêm do Google Fonts,
+   então a página precisa de internet para abrir com as fontes certas.
+
+ANIMAÇÕES
+- Quem ativa "reduzir movimento" no celular ou computador vê a versão parada,
+  com todo o conteúdo.
+
+FOTOS
+- Unsplash (unsplash.com/license), uso gratuito. A toalhinha de renda foi montada
+  a partir da foto de renda de Anna Evans; a sombra de palmeira também é foto do Unsplash.
+- Se virar site de cliente de verdade, troque pelas fotos dos bolos dela.
