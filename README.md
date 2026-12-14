@@ -14,3 +14,5 @@ publicado como um projeto separado na Vercel.
 | `docs/` | Leia-me e créditos das fotos de cada site |
 
 Fotos: Unsplash e Pexels (licenças gratuitas). Vídeo do Petal & Polish: Mixkit.
+
+Publicado na Vercel: cada pasta é um projeto com o mesmo nome.
