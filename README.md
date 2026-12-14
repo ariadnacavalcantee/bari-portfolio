@@ -10,6 +10,7 @@ publicado como um projeto separado na Vercel.
 | `honey-oak-hair-studio/` | Honey & Oak Hair Studio · Hair salon · Charlotte |
 | `petal-and-polish/` | Petal & Polish Nail Studio · Nail studio · Raleigh |
 | `arch-and-lash-studio/` | Arch & Lash Studio · Lash & brow studio · Arlington, VA |
+| `bari-site/` | O site da Bari Studio (baristudiodesign.com), em React + Vite |
 | `shots/` | Telas de celular de cada projeto (usadas nos cards do site da Bari), inclusive a Lumi Skin Studio |
 | `docs/` | Leia-me e créditos das fotos de cada site |
 
