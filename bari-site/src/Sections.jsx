@@ -5,7 +5,7 @@ import Asterisk, { Wordmark } from './Asterisk.jsx'
 const ease = [0.2, 0.7, 0.2, 1]
 const INK = '#4A1640'
 // E-mail oficial da Bari: recebe os pedidos do formulário.
-export const CONTACT_EMAIL = 'hellobaristudio@outlook.com'
+export const CONTACT_EMAIL = 'hello@baristudiodesign.com'
 // O conteúdo já nasce visível; a animação é só um leve deslize quando entra na tela.
 export const Reveal = ({ children, delay = 0, y = 14, className, style }) => (
   <motion.div className={className} style={style}
