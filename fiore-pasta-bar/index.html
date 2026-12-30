@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiore Pasta Bar · Fresh pasta in East Passyunk, Philadelphia</title>
+<meta name="claude:search" content="A one-page concept website for a fictional fresh pasta bar in Philadelphia, made as a portfolio sample by a design studio. Visitors pick a sauce and the whole page changes colour, build their own bowl (shape, size, heat, extras) while an illustrated plate updates live, add it to a sample order, and book a table. Bold Italian deli poster style with huge condensed type, works on desktop and mobile.">
+<meta name="description" content="Fresh pasta rolled every morning in East Passyunk. Pick your sauce, build your bowl, order for pickup or book a table.">
+<meta name="theme-color" content="#B32D1A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* IDEA: an Italian deli poster that takes the colour of the sauce you pick. Every colour is a CSS variable animated with @property. */
+@property --bg{syntax:'<color>';inherits:true;initial-value:#B32D1A}
+@property --soft{syntax:'<color>';inherits:true;initial-value:#9A2414}
+@property --ink{syntax:'<color>';inherits:true;initial-value:#FFF3E6}
+@property --acc{syntax:'<color>';inherits:true;initial-value:#F6C453}
+@property --card{syntax:'<color>';inherits:true;initial-value:#FFF3E6}
+@property --cink{syntax:'<color>';inherits:true;initial-value:#3A120A}
+:root{--disp:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--ease:cubic-bezier(.22,.7,.18,1);transition:--bg .7s var(--ease),--soft .7s var(--ease),--ink .7s var(--ease),--acc .7s var(--ease),--card .7s var(--ease),--cink .7s var(--ease)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
+html{background:var(--page,#B32D1A)}
+body{margin:0;background:transparent;color:var(--ink);font:400 16.5px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;color-scheme:light;padding-bottom:84px}
+h1,h2,h3{margin:0;font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.88;letter-spacing:-.01em}
+h2{font-size:clamp(52px,9vw,112px)}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:0}
+p{margin:0 0 1em}a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:min(1240px,100%);margin-inline:auto;padding-inline:clamp(16px,3.5vw,40px)}
+.band{padding-block:clamp(64px,9vw,120px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer;text-decoration:none;transition:transform .2s var(--ease)}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.acc{background:var(--acc);color:var(--cink)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--ink);color:var(--bg);font-size:13.5px;text-align:center;padding:8px 16px}
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.logo{font-family:var(--serif);font-style:italic;font-size:40px;line-height:1;text-decoration:none;margin-right:auto}
+.logo b{font-family:var(--disp);font-style:normal;font-size:15px;letter-spacing:.12em;vertical-align:middle;margin-left:8px;font-weight:800}
+.nav nav{display:flex;gap:22px}.nav nav a{text-decoration:none;font-weight:500}
+.cartbtn{position:relative;width:48px;height:48px;border-radius:50%;border:0;background:var(--soft);cursor:pointer;display:grid;place-items:center}
+.cartbtn svg{width:22px;height:22px}
+.cartbtn i{position:absolute;top:-2px;right:-2px;min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:var(--cink);font:700 12px/22px var(--sans);font-style:normal;text-align:center;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.cartbtn i.on{transform:scale(1)}
+@media(max-width:820px){.nav nav{display:none}.nav .book{display:none}}
+</style>
+<div class="note">Concept project by <a href="https://baristudiodesign.com">Bari Studio</a> · Fiore Pasta Bar is a fictional restaurant</div>
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#top">Fiore<b>PASTA BAR</b></a>
+ <nav><a href="#build">Build a bowl</a><a href="#menu">Menu</a><a href="#book">Book</a><a href="#visit">Visit</a></nav>
+ <a class="btn book" href="#book">Book a table</a>
+ <button class="cartbtn" id="cartBtn" aria-label="Open your order"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 8h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i id="cartN">0</i></button>
+</div></header>
+
+<style>
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;padding-block:clamp(24px,4vw,56px) clamp(40px,6vw,80px)}
+.kick{display:inline-flex;gap:8px;align-items:center;background:var(--soft);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500}
+.kick span{width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.sname{white-space:nowrap;font-size:clamp(84px,15vw,200px);margin:18px 0 6px;transition:opacity .25s,transform .45s var(--ease)}
+.sname.out{opacity:0;transform:translateY(24px)}
+.tag{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.2vw,40px);line-height:1.1;max-width:15em;margin-bottom:28px;transition:opacity .25s}
+.tag.out{opacity:0}
+.picker{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.pick{display:flex;flex-direction:column;align-items:center;gap:6px;border:0;background:none;cursor:pointer;padding:4px;font-size:13.5px;font-weight:500}
+.pick img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 0 3px transparent;transition:box-shadow .3s,transform .3s var(--ease)}
+.pick:hover img{transform:translateY(-3px) rotate(-8deg)}
+.pick[aria-pressed=true] img{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--ink)}
+.hrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.price{font-family:var(--disp);font-weight:800;font-size:28px;margin-right:8px}
+.plate{position:relative;aspect-ratio:1;width:min(100%,580px);justify-self:center}
+.tilt{position:relative;width:100%;height:100%;transform-style:preserve-3d;will-change:transform}
+.dish{position:absolute;inset:0;transform-style:preserve-3d}
+.pl{position:absolute;inset:0}
+.pl img{width:100%;height:100%;display:block;filter:drop-shadow(0 36px 40px rgba(0,0,0,.32))}
+.fl{position:absolute;will-change:transform;pointer-events:none}
+#splash{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.bit{position:absolute;pointer-events:none;z-index:2;box-shadow:0 3px 4px rgba(0,0,0,.25)}
+.fl img{width:100%;display:block;filter:drop-shadow(0 22px 16px rgba(0,0,0,.35))}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pop{animation:pop .6s var(--ease)}
+@keyframes pop{0%{transform:scale(.86) rotate(-14deg);opacity:.4}100%{transform:none;opacity:1}}
+.chip{position:absolute;background:var(--card);color:var(--cink);border-radius:18px;padding:10px 16px;font-size:14px;line-height:1.3;box-shadow:0 18px 40px -16px rgba(0,0,0,.4)}
+.chip b{display:block;font-family:var(--disp);font-size:24px;font-weight:800}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.plate{order:-1;width:min(80vw,400px);margin-block:10px 20px}.chip{display:none}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="kick"><span></span>Rolled fresh every morning in East Passyunk</span>
+  <h1 class="sname" id="sname">Pomodoro</h1>
+  <p class="tag" id="stag">Slow San Marzano tomatoes, basil, good olive oil.</p>
+  <div class="picker" id="picker" role="group" aria-label="Pick a sauce"></div>
+  <div class="hrow"><span class="price" id="hprice">from $18</span><a class="btn acc" href="#build">Build your bowl</a><a class="btn ghost" href="#book">Book a table</a></div>
+ </div>
+ <div class="plate" id="plate3d"><div class="tilt" id="tilt"><div class="dish" id="dish"></div><div id="floaters"></div></div>
+  <div class="chip" style="left:-6%;bottom:6%"><b>15 min</b>pickup, any bowl</div>
+ </div>
+</div></section>
+
+<style>
+.marq{background:var(--ink);color:var(--bg);overflow:hidden;white-space:nowrap;padding:14px 0}
+.marq div{display:inline-block;animation:mq 26s linear infinite;font-family:var(--disp);font-weight:800;font-size:28px;text-transform:uppercase;letter-spacing:.02em}
+.marq span{margin:0 22px;color:var(--acc)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<style>
+.build .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.stage{position:sticky;top:96px;background:var(--soft);border-radius:36px;padding:clamp(20px,3vw,40px);text-align:center}
+.stage #buildPlate{width:min(100%,460px);margin:0 auto}
+.stage #buildPlate{position:relative;aspect-ratio:1}.stage #buildPlate img{width:100%;height:100%;display:block;filter:drop-shadow(0 30px 34px rgba(0,0,0,.35))}
+.xt{position:absolute;background:var(--card);color:var(--cink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;box-shadow:0 12px 24px -10px rgba(0,0,0,.4);animation:pop .5s var(--ease)}
+.sum{font-family:var(--serif);font-style:italic;font-size:24px;margin:10px 0 0}
+.opts h2{margin-bottom:12px}
+.lead{font-size:18px;max-width:34em;opacity:.85;margin-bottom:28px}
+.grp{background:var(--card);color:var(--cink);border-radius:28px;padding:22px 22px 18px;margin-bottom:14px}
+.grp h3{font-size:30px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:baseline}
+.grp h3 small{font-family:var(--sans);font-size:14px;font-weight:500;text-transform:none;opacity:.7}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid color-mix(in srgb,var(--cink) 18%,transparent);background:transparent;color:var(--cink);cursor:pointer;font-weight:500;transition:background .2s,color .2s,border-color .2s}
+.seg button[aria-pressed=true]{background:var(--cink);color:var(--card);border-color:var(--cink)}
+.heat{display:flex;align-items:center;gap:14px}
+.heat input{flex:1;accent-color:var(--bg);height:44px}
+.heat output{font-weight:700;width:5.5em;text-align:right}
+.ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ex label{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border-radius:16px;border:2px solid color-mix(in srgb,var(--cink) 14%,transparent);cursor:pointer;font-weight:500}
+.ex label:has(input:checked){border-color:var(--cink);background:color-mix(in srgb,var(--cink) 7%,transparent)}
+.ex input{accent-color:var(--cink);width:18px;height:18px}
+.ex em{margin-left:auto;font-style:normal;opacity:.7;font-size:14px}
+.addrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}
+.qty{display:flex;align-items:center;background:var(--soft);border-radius:999px}
+.qty button{width:48px;height:48px;border:0;background:none;cursor:pointer;font-size:22px}
+.qty span{width:28px;text-align:center;font-weight:700}
+.total{font-family:var(--disp);font-weight:800;font-size:44px;margin-left:auto}
+@media(max-width:820px){.build .wrap{grid-template-columns:minmax(0,1fr)}.stage{position:relative;top:0}.ex{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band build" id="build"><div class="wrap">
+ <div class="stage"><div id="buildPlate"></div><p class="sum" id="sum"></p></div>
+ <div class="opts">
+  <h2>Build your <span class="it">bowl</span></h2>
+  <p class="lead">Every choice shows up on the plate. Pick it up in 15 minutes, or eat it here with a glass of something.</p>
+  <div class="grp"><h3>Sauce <small id="sauceNote"></small></h3><div class="seg" id="segSauce"></div></div>
+  <div class="grp"><h3>Shape</h3><div class="seg" id="segShape"></div></div>
+  <div class="grp"><h3>Size</h3><div class="seg" id="segSize"></div></div>
+  <div class="grp"><h3>Heat</h3><div class="heat"><input type="range" id="heat" min="0" max="3" step="1" value="1" aria-label="Heat level"><output id="heatOut">A little</output></div></div>
+  <div class="grp"><h3>Extras</h3><div class="ex" id="extras"></div></div>
+  <div class="addrow">
+   <div class="qty"><button id="qMinus" aria-label="One less">−</button><span id="qN">1</span><button id="qPlus" aria-label="One more">+</button></div>
+   <button class="btn" id="addBtn">Add to order</button>
+   <span class="total" id="total">$18</span>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.menu{background:var(--card);color:var(--cink)}
+.menu h2{margin-bottom:36px}
+.mcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.mcols h3{font-size:34px;border-bottom:3px solid var(--cink);padding-bottom:8px;margin-bottom:14px}
+.mi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--cink) 16%,transparent)}
+.mi b{font-weight:700}.mi span{font-weight:700}.mi small{grid-column:1/-1;opacity:.72;font-size:14.5px}
+@media(max-width:820px){.mcols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band menu" id="menu"><div class="wrap">
+ <h2>The <span class="it">menu</span></h2>
+ <div class="mcols" id="mcols"></div>
+</div></section>
+
+<style>
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.story p{font-size:19px;max-width:32em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.facts div{background:var(--soft);border-radius:24px;padding:18px}
+.facts b{display:block;font-family:var(--disp);font-size:48px;line-height:1;color:var(--acc)}
+.ph3d{position:relative;width:min(100%,400px);perspective:1100px}
+.card3d{border-radius:32px;overflow:hidden;box-shadow:0 40px 60px -30px rgba(0,0,0,.55);transition:transform .5s var(--ease)}
+.card3d img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.ph3d:hover .card3d{transform:translateY(-6px)}
+.flt{position:absolute;filter:drop-shadow(0 18px 14px rgba(0,0,0,.35));animation:bob 5s ease-in-out infinite}
+.flt+.flt{animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-14px) rotate(8deg)}}
+@media(max-width:820px){.story .wrap{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story"><div class="wrap">
+ <div>
+  <h2>Rolled at <span class="it">seven</span></h2>
+  <p style="margin-top:24px">Fiore is a twelve-seat pasta bar on East Passyunk. Every morning we roll the day’s pasta by hand, cook the sauces low and slow, and open the doors at 11:30. When the dough runs out, we close the kitchen.</p>
+  <div class="facts"><div><b>5</b>sauces, every day</div><div><b>12</b>seats at the bar</div><div><b>15′</b>pickup, any bowl</div></div>
+ </div>
+ <div class="ph3d" style="justify-self:center"><div class="card3d"><img src="img/photo-bowl.webp" alt="A bowl of spaghetti in tomato sauce with parsley" width="620" height="1100" loading="lazy"></div></div>
+</div></section>
+
+<style>
+.bookw{background:var(--soft)}
+.bookw .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+form.bk{background:var(--card);color:var(--cink);border-radius:32px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.f{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.f.full{grid-column:1/-1}
+.f input,.f textarea{font-size:16px;font-weight:400;min-height:48px;border-radius:14px;border:2px solid color-mix(in srgb,var(--cink) 16%,transparent);background:transparent;color:var(--cink);padding:10px 14px}
+.f textarea{min-height:80px;resize:vertical}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slots button{min-height:44px;padding:0 14px;border-radius:12px;border:2px solid color-mix(in srgb,var(--cink) 16%,transparent);background:transparent;color:var(--cink);cursor:pointer;font-weight:500}
+.slots button[aria-pressed=true]{background:var(--cink);color:var(--card);border-color:var(--cink)}
+.slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.gst{display:flex;align-items:center;gap:6px}
+.gst button{width:44px;height:44px;border-radius:50%;border:2px solid color-mix(in srgb,var(--cink) 20%,transparent);background:none;color:var(--cink);font-size:20px;cursor:pointer}
+.gst span{min-width:4.5em;text-align:center;font-size:17px}
+.bk .btn{grid-column:1/-1;justify-content:center;background:var(--cink);color:var(--card)}
+.done{display:none;grid-column:1/-1;text-align:center;padding:20px 8px}
+.done h3{font-size:64px}.done .tick{width:72px;height:72px;border-radius:50%;background:var(--acc);display:grid;place-items:center;margin:0 auto 14px;animation:pop .6s var(--ease)}
+.done dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}
+.done dt{font-size:12.5px;opacity:.7}.done dd{margin:0;font-family:var(--disp);font-size:26px;font-weight:800}
+form.bk.sent>*:not(.done){display:none}form.bk.sent .done{display:block}
+@media(max-width:820px){.bookw .wrap{grid-template-columns:minmax(0,1fr)}form.bk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band bookw" id="book"><div class="wrap">
+ <div><h2>Your table is <span class="it">waiting</span></h2>
+  <p class="lead" style="margin-top:20px">Twelve seats, so we hold every one. Book in a few taps and we’ll text you to confirm.</p>
+  <p style="opacity:.8">Walk-ins welcome at the bar when there’s room.</p>
+  <div class="ph3d" style="margin-top:28px;width:min(100%,360px)"><div class="card3d"><img src="img/photo-pot.webp" alt="Spaghetti carbonara in a red enamel pot on a checked tablecloth" width="733" height="1100" loading="lazy"></div></div></div>
+ <form class="bk" id="bk" novalidate>
+  <label class="f">Name<input id="bName" autocomplete="name" placeholder="Your name" required></label>
+  <label class="f">Date<input id="bDate" type="date" required></label>
+  <div class="f full">Time<div class="slots" id="slots" role="group" aria-label="Pick a time"></div></div>
+  <div class="f">Guests<div class="gst"><button type="button" id="gMinus" aria-label="Fewer guests">−</button><span id="gN">2 guests</span><button type="button" id="gPlus" aria-label="More guests">+</button></div></div>
+  <label class="f">Phone<input id="bPhone" type="tel" autocomplete="tel" placeholder="(215) 555-0134"></label>
+  <label class="f full">Anything we should know?<textarea id="bNote" placeholder="Birthday, allergies, a high chair…"></textarea></label>
+  <button class="btn" type="submit">Book my table</button>
+  <div class="done"><div class="tick"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 12l5 5 9-10"/></svg></div><h3>A <span class="it">presto!</span></h3><p>This is a sample site, so no table was booked.</p><dl id="doneDl"></dl><button type="button" class="btn ghost" id="again" style="color:var(--cink);box-shadow:inset 0 0 0 2px var(--cink)">Book another</button></div>
+ </form>
+</div></section>
+
+<style>
+.visit .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.visit h2{grid-column:1/-1;margin-bottom:16px}
+.vc{background:var(--soft);border-radius:28px;padding:24px}
+.vc h3{font-size:30px;margin-bottom:10px}
+.vc p{margin:0}
+.hrs{display:grid;grid-template-columns:auto auto;gap:4px 16px}
+@media(max-width:820px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:var(--bg);padding:40px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+footer .logo{color:var(--bg);font-size:52px}
+</style>
+<section class="band visit" id="visit"><div class="wrap">
+ <h2>Come <span class="it">hungry</span></h2>
+ <div class="vc"><h3>Find us</h3><p>East Passyunk Avenue<br>South Philadelphia, PA</p><p style="margin-top:10px;opacity:.75;font-size:14.5px">Sample address for a fictional business</p></div>
+ <div class="vc"><h3>Hours</h3><div class="hrs"><span>Tue to Thu</span><span>11:30 to 9</span><span>Fri and Sat</span><span>11:30 to 10</span><span>Sunday</span><span>12 to 8</span><span>Monday</span><span>Rolling dough</span></div></div>
+ <div class="vc"><h3>Say ciao</h3><p>hello@fiorepasta.example</p><p>@fiorepastabar</p></div>
+</div></section>
+<footer><div class="wrap"><span class="logo">Fiore</span><span style="font-size:14px">Concept project designed by <a href="https://baristudiodesign.com">Bari Studio</a>. Fiore Pasta Bar is fictional. Photos from Unsplash and Pexels.</span></div></footer>
+
+<style>
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 20px 40px -14px rgba(0,0,0,.5)}
+.mbar b{font-family:var(--disp);font-size:24px;font-weight:800;margin-left:auto}
+.mbar .btn{background:var(--acc);color:var(--cink);min-height:44px}
+@media(min-width:821px){.mbar{display:none}body{padding-bottom:0}}
+.drawer{position:fixed;inset:0;z-index:50;display:none}
+.drawer.open{display:block}
+.drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.drawer aside{position:absolute;right:0;top:0;bottom:0;width:min(440px,100%);background:var(--card);color:var(--cink);padding:24px;display:flex;flex-direction:column;gap:14px;animation:slide .45s var(--ease);overflow:auto}
+@keyframes slide{from{transform:translateX(100%)}}
+.drawer h3{font-size:44px}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--cink) 16%,transparent)}
+.li small{opacity:.7}.li button{grid-column:2;justify-self:end;border:0;background:none;color:var(--cink);text-decoration:underline;cursor:pointer;font-size:14px;padding:4px 0}
+.x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;border:0;background:color-mix(in srgb,var(--cink) 10%,transparent);color:var(--cink);font-size:22px;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:96px;z-index:60;transform:translate(-50%,30px);opacity:0;background:var(--acc);color:var(--cink);font-weight:700;padding:12px 22px;border-radius:999px;transition:.4s var(--ease);pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="mbar"><span id="mSum">Pomodoro bowl</span><b id="mTot">$18</b><a class="btn" href="#build" id="mAdd">Build</a></div>
+<div class="drawer" id="drawer"><div class="scrim" id="scrim"></div><aside role="dialog" aria-label="Your order">
+ <button class="x" id="closeD" aria-label="Close">×</button>
+ <h3>Your <span class="it">order</span></h3>
+ <div id="lines"></div>
+ <label class="f">Pickup time<select id="pick" style="min-height:48px;border-radius:14px;border:2px solid color-mix(in srgb,var(--cink) 16%,transparent);background:transparent;padding:0 12px;font-size:16px"><option>As soon as possible (15 min)</option><option>6:00 pm</option><option>6:30 pm</option><option>7:00 pm</option></select></label>
+ <div style="display:flex;justify-content:space-between;font-family:var(--disp);font-size:30px;font-weight:800"><span>Total</span><span id="dTot">$0</span></div>
+ <button class="btn" id="place" style="justify-content:center;background:var(--cink);color:var(--card)">Place order</button>
+ <p id="placed" style="display:none;font-size:15px">Grazie! In a real Fiore site this order would go to the kitchen. This one is a sample, so nothing was charged or sent.</p>
+</aside></div>
+<div id="splash"></div>
+<div class="toast" id="toast">Added to your order</div>
+
+<script>
+{
+const SAUCES={
+ pomodoro:{n:'Pomodoro',t:'Slow San Marzano tomatoes, basil, good olive oil.',p:18,bg:'#B32D1A',soft:'#9A2414',ink:'#FFF3E6',acc:'#F6C453',card:'#FFF3E6',cink:'#3A120A',sauce:'#C9361F',g:['basil','parm']},
+ pesto:{n:'Pesto',t:'Basil, pine nuts and pecorino. Pounded, never blended.',p:19,bg:'#2E5631',soft:'#25482A',ink:'#F4F1E1',acc:'#E9C46A',card:'#F4F1E1',cink:'#1E3320',sauce:'#5A9440',g:['basil','pine']},
+ alfredo:{n:'Alfredo',t:'Butter, parmigiano and cream, with grilled chicken on top.',p:22,bg:'#E9DCC3',soft:'#DECDAA',ink:'#3B2614',acc:'#B5532E',card:'#FFF9EE',cink:'#3B2614',sauce:'#F1E6CC',g:[]},
+ carbonara:{n:'Carbonara',t:'Egg yolk, pecorino, crispy guanciale, lots of pepper.',p:21,bg:'#F2C14E',soft:'#E6AF35',ink:'#2A1709',acc:'#B32D1A',card:'#FFF8E6',cink:'#2A1709',sauce:'#F6D98A',g:['pepper','guanciale']},
+};
+const SHAPES={spaghetti:'Spaghetti',rigatoni:'Rigatoni',pappardelle:'Pappardelle',gnocchi:'Gnocchi'};
+const SIZES={regular:['Regular',0],large:['Large',6]};
+const EXTRAS={burrata:['Burrata',6],parm:['Extra pecorino',2],bread:['Garlic bread',5],basil:['More basil',1]};
+const HEAT=['No heat','A little','Spicy','Very spicy'];
+const S={sauce:'pomodoro',shape:'spaghetti',size:'regular',heat:1,ex:{},q:1};
+let cart=[];
+const $=id=>document.getElementById(id);
+
+// ---------- photos in 3D ----------
+const mini=k=>`<img src="img/plate-${k}.webp" alt="" width="64" height="64">`;
+const T=n=>'img/tomato-'+n+'.webp',LF='img/leaf.webp';
+const FL={pomodoro:[],pesto:[],alfredo:[],carbonara:[]};
+let floaters=[];
+function setFloaters(k,first){const box=$('floaters');floaters.forEach(f=>{f.el.animate([{opacity:1},{opacity:0,transform:f.el.style.transform+' scale(.3)'}],{duration:350,fill:'forwards'});setTimeout(()=>f.el.remove(),360)});
+ floaters=FL[k].map(([src,x,y,w,z,r],i)=>{const el=document.createElement('div');el.className='fl';el.style.cssText=`left:${x}%;top:${y}%;width:${w}%`;el.innerHTML=`<img src="${src}" alt="">`;box.appendChild(el);
+  el.animate([{opacity:0,scale:.2},{opacity:1,scale:1}],{duration:first?900:600,delay:(first?400:250)+i*70,easing:'cubic-bezier(.3,1.5,.5,1)',fill:'backwards'});return{el,z,r,ph:i*1.3}})}
+function setDish(k,first){const d=$('dish'),old=[...d.children],n=document.createElement('div');n.className='pl';n.innerHTML=`<img src="img/plate-${k}.webp" alt="${SAUCES[k].n} pasta on a plate" width="1000" height="1000">`;d.appendChild(n);
+ old.forEach(o=>o.animate([{transform:'none',opacity:1},{transform:'translateX(-40%) scale(.85)',opacity:0}],{duration:700,easing:'cubic-bezier(.6,0,.4,1)',fill:'forwards'}).finished.then(()=>o.remove()));
+ n.animate([{transform:first?'translateY(8%) scale(.9)':'translateX(40%) scale(.85)',opacity:0},{transform:'none',opacity:1}],{duration:first?1100:800,delay:first?0:120,easing:'cubic-bezier(.2,.9,.2,1)',fill:'backwards'});
+ setFloaters(k,first)}
+// ---------- render ----------
+const money=n=>'$'+n;
+function unit(){return SAUCES[S.sauce].p+SIZES[S.size][1]+Object.keys(S.ex).filter(k=>S.ex[k]).reduce((a,k)=>a+EXTRAS[k][1],0)}
+function summary(){const ex=Object.keys(S.ex).filter(k=>S.ex[k]).map(k=>EXTRAS[k][0].toLowerCase());return `${SIZES[S.size][0]} ${SAUCES[S.sauce].n.toLowerCase()} ${SHAPES[S.shape].toLowerCase()}${ex.length?', '+ex.join(', '):''}`}
+function theme(splash){const c=SAUCES[S.sauce],r=document.documentElement.style;for(const k of['bg','soft','ink','acc','card','cink'])r.setProperty('--'+k,c[k]);
+ if(!splash||matchMedia('(prefers-reduced-motion:reduce)').matches){r.setProperty('--page',c.bg)}else{const sp=$('splash'),{x,y}=splash,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));sp.style.background=c.bg;
+  sp.getAnimations().forEach(a=>a.cancel());sp.animate([{clipPath:`circle(0px at ${x}px ${y}px)`},{clipPath:`circle(${R}px at ${x}px ${y}px)`}],{duration:750,easing:'cubic-bezier(.65,0,.35,1)'}).finished.then(()=>{if(S.sauce&&SAUCES[S.sauce].bg==c.bg)r.setProperty('--page',c.bg)}).catch(()=>{})}document.querySelector('meta[name=theme-color]')?.setAttribute('content',c.bg)}
+function draw(pop){const c=SAUCES[S.sauce];
+ const bp=$('buildPlate');if(bp.dataset.k!=S.sauce){bp.dataset.k=S.sauce;bp.innerHTML=`<img src="img/plate-${S.sauce}.webp" alt="" class="pop">`}
+ bp.querySelectorAll('.xt').forEach(x=>x.remove());const XP=[[-4,8],[78,4],[-2,78],[74,80]];Object.keys(S.ex).filter(k=>S.ex[k]).forEach((k,i)=>{const t=document.createElement('span');t.className='xt';t.textContent='+ '+EXTRAS[k][0];t.style.left=XP[i][0]+'%';t.style.top=XP[i][1]+'%';bp.appendChild(t)});
+ $('total').textContent=money(unit()*S.q);$('mTot').textContent=money(unit()*S.q);$('sum').textContent=summary();$('mSum').textContent=c.n+' bowl';
+ $('hprice').textContent='from '+money(c.p);$('sauceNote').textContent='from '+money(c.p);
+ document.querySelectorAll('[data-k]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.k]==b.dataset.v));
+ $('heatOut').textContent=HEAT[S.heat];$('qN').textContent=S.q}
+function fit(){const n=$('sname');n.style.fontSize='';const w=n.clientWidth,sw=n.scrollWidth;if(sw>w)n.style.fontSize=(parseFloat(getComputedStyle(n).fontSize)*w/sw*.97)+'px'}
+addEventListener('resize',fit);document.fonts?.ready.then(fit);
+const BITS={pomodoro:[['#E2341D',7,4,2],['#3E8E3A',10,6,50]],pesto:[['#F3E2B5',11,6,50],['#3E8E3A',9,6,50]],alfredo:[['#FBF1CF',16,6,2],['#4E9A3E',6,6,50]],carbonara:[['#1d1a17',4,4,50],['#FBF1CF',14,5,2]]};
+function rain(k){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const box=$('floaters');for(let i=0;i<48;i++){const[col,w,h,br]=BITS[k][i%BITS[k].length];const b=document.createElement('i');b.className='bit';
+ const a=Math.random()*6.28,d=Math.sqrt(Math.random())*30,x=50+Math.cos(a)*d,y=50+Math.sin(a)*d,rot=Math.random()*360;
+ b.style.cssText=`left:${x}%;top:${y}%;width:${w*1.4}px;height:${h*1.4}px;border-radius:${br}%;background:${col}`;box.appendChild(b);
+ b.animate([{transform:`translateY(-${260+Math.random()*200}px) rotate(${rot}deg)`,opacity:0},{opacity:1,offset:.25},{transform:`translateY(0) rotate(${rot+180}deg)`,opacity:1,offset:.7},{transform:`translateY(0) rotate(${rot+180}deg)`,opacity:0}],{duration:1600+Math.random()*500,delay:250+i*14,easing:'cubic-bezier(.3,.6,.4,1)',fill:'both'}).finished.then(()=>b.remove())}}
+function setSauce(k,ev){if(k==S.sauce)return;S.sauce=k;let p;if(ev&&ev.clientX){p={x:ev.clientX,y:ev.clientY}}else{const r=document.querySelector(`[data-v=${k}]`).getBoundingClientRect();p={x:r.left+r.width/2,y:r.top+r.height/2}}theme(p);rain(k);
+ const n=$('sname'),t=$('stag');n.classList.add('out');t.classList.add('out');
+ setTimeout(()=>{n.textContent=SAUCES[k].n;t.textContent=SAUCES[k].t;fit();n.classList.remove('out');t.classList.remove('out')},260);setDish(k);draw()}
+
+$('picker').innerHTML=Object.keys(SAUCES).map(k=>`<button class="pick" data-k="sauce" data-v="${k}">${mini(k)}${SAUCES[k].n}</button>`).join('');
+const seg=(id,key,obj)=>$(id).innerHTML=Object.keys(obj).map(k=>`<button type="button" data-k="${key}" data-v="${k}">${Array.isArray(obj[k])?obj[k][0]+(obj[k][1]?' +$'+obj[k][1]:''):(obj[k].n||obj[k])}</button>`).join('');
+seg('segSauce','sauce',SAUCES);seg('segShape','shape',SHAPES);seg('segSize','size',SIZES);
+$('extras').innerHTML=Object.keys(EXTRAS).map(k=>`<label><input type="checkbox" id="ex-${k}" data-ex="${k}">${EXTRAS[k][0]}<em>+$${EXTRAS[k][1]}</em></label>`).join('');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;if(b.dataset.k=='sauce')setSauce(b.dataset.v,e);else{S[b.dataset.k]=b.dataset.v;draw()}});
+$('extras').addEventListener('change',e=>{S.ex[e.target.dataset.ex]=e.target.checked;draw()});
+$('heat').addEventListener('input',e=>{S.heat=+e.target.value;draw()});
+$('qMinus').onclick=()=>{S.q=Math.max(1,S.q-1);draw()};$('qPlus').onclick=()=>{S.q=Math.min(9,S.q+1);draw()};
+$('marq').innerHTML=Array(2).fill(Object.values(SAUCES).map(c=>c.n+'<span>✿</span>').join('')+'Fresh every morning<span>✿</span>').join('');
+
+// ---------- cart ----------
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('on'),1800)}
+function renderCart(){const n=cart.reduce((a,l)=>a+l.q,0);$('cartN').textContent=n;$('cartN').classList.toggle('on',n>0);
+ $('lines').innerHTML=cart.length?cart.map((l,i)=>`<div class="li"><b>${l.q} × ${l.name}</b><span>${money(l.price*l.q)}</span><small>${l.desc}</small><button data-rm="${i}">Remove</button></div>`).join(''):'<p style="opacity:.7">Nothing here yet. Build a bowl to start.</p>';
+ $('dTot').textContent=money(cart.reduce((a,l)=>a+l.price*l.q,0))}
+$('addBtn').onclick=()=>{cart.push({name:SAUCES[S.sauce].n+' bowl',desc:summary()+', '+HEAT[S.heat].toLowerCase(),price:unit(),q:S.q});renderCart();toast('Added '+S.q+' × '+SAUCES[S.sauce].n+' bowl');
+ $('cartN').animate([{transform:'scale(1.6)'},{transform:'scale(1)'}],{duration:400,easing:'cubic-bezier(.3,1.6,.5,1)'})};
+$('mAdd').addEventListener('click',e=>{if(document.querySelector('#build').getBoundingClientRect().top<200){e.preventDefault();$('addBtn').click()}});
+const openD=()=>{$('placed').style.display='none';$('drawer').classList.add('open');$('closeD').focus()},closeD=()=>$('drawer').classList.remove('open');
+$('cartBtn').onclick=openD;$('closeD').onclick=closeD;$('scrim').onclick=closeD;addEventListener('keydown',e=>{if(e.key=='Escape')closeD()});
+$('lines').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(b){cart.splice(+b.dataset.rm,1);renderCart()}});
+$('place').onclick=()=>{if(!cart.length){toast('Add a bowl first');return}$('placed').style.display='block';cart=[];renderCart()};
+
+// ---------- booking ----------
+const SL=['5:30','6:00','6:30','7:00','7:30','8:00','8:30'],FULL=['7:00','7:30'];let slot='6:30',guests=2;
+$('slots').innerHTML=SL.map(s=>`<button type="button" data-slot="${s}" ${FULL.includes(s)?'disabled aria-label="'+s+' pm, full"':''}>${s} pm</button>`).join('');
+const paintSlots=()=>document.querySelectorAll('[data-slot]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.slot==slot));paintSlots();
+$('slots').addEventListener('click',e=>{const b=e.target.closest('[data-slot]');if(b&&!b.disabled){slot=b.dataset.slot;paintSlots()}});
+const g=()=>$('gN').textContent=guests+(guests==1?' guest':' guests');
+$('gMinus').onclick=()=>{guests=Math.max(1,guests-1);g()};$('gPlus').onclick=()=>{guests=Math.min(8,guests+1);g()};
+const d=new Date();d.setDate(d.getDate()+1);const iso=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
+$('bDate').min=iso(new Date());if(!$('bDate').value)$('bDate').value=iso(d);
+$('bk').addEventListener('submit',e=>{e.preventDefault();if(!$('bName').value.trim()){$('bName').focus();$('bName').placeholder='Add your name to book';return}
+ const dt=new Date($('bDate').value+'T12:00');
+ $('doneDl').innerHTML=[['Date',dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})],['Time',slot+' pm'],['Guests',guests]].map(([a,b])=>`<div><dt>${a}</dt><dd></dd></div>`).join('');
+ [...$('doneDl').querySelectorAll('dd')].forEach((el,i)=>el.textContent=[dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),slot+' pm',guests][i]);
+ $('bk').classList.add('sent')});
+$('again').onclick=()=>{$('bk').reset();$('bDate').value=iso(d);$('bk').classList.remove('sent')};
+
+// ---------- menu ----------
+const MENU=[['Pasta',[...Object.values(SAUCES).map(c=>[c.n,c.p,c.t]),['Nero',23,'Squid ink, garlic, a little chili and lemon zest.'],['Vodka rosa',20,'Tomato, cream and a splash of vodka.']]],
+ ['To start',[['Burrata',14,'Grilled bread, olive oil, flaky salt'],['Marinated olives',7,'Orange peel, fennel, chili'],['Garlic bread',8,'Butter, parsley, too much garlic'],['Little gem salad',12,'Lemon, pecorino, crunchy breadcrumbs']]],
+ ['After',[['Tiramisù',10,'Made every morning, served in a jar'],['Olive oil cake',9,'Citrus, mascarpone'],['Affogato',7,'Vanilla gelato, hot espresso'],['Limoncello spritz',12,'Lemon, prosecco, soda']]]];
+$('mcols').innerHTML=MENU.map(([h,items])=>`<div><h3>${h}</h3>${items.map(([n,p,t])=>`<div class="mi"><b>${n}</b><span>$${p}</span><small>${t}</small></div>`).join('')}</div>`).join('');
+
+theme();setDish(S.sauce,true);draw();renderCart();fit();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
