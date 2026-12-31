@@ -17,8 +17,9 @@
 @property --ink{syntax:'<color>';inherits:true;initial-value:#FFF3E6}
 @property --acc{syntax:'<color>';inherits:true;initial-value:#F6C453}
 @property --card{syntax:'<color>';inherits:true;initial-value:#FFF3E6}
+@property --acci{syntax:'<color>';inherits:true;initial-value:#3A120A}
 @property --cink{syntax:'<color>';inherits:true;initial-value:#3A120A}
-:root{--disp:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--ease:cubic-bezier(.22,.7,.18,1);transition:--bg .7s var(--ease),--soft .7s var(--ease),--ink .7s var(--ease),--acc .7s var(--ease),--card .7s var(--ease),--cink .7s var(--ease)}
+:root{--disp:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;--serif:"Instrument Serif",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--ease:cubic-bezier(.22,.7,.18,1);transition:--bg .7s var(--ease),--soft .7s var(--ease),--ink .7s var(--ease),--acc .7s var(--ease),--card .7s var(--ease),--cink .7s var(--ease),--acci .7s var(--ease)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}
 html{background:var(--page,#B32D1A)}
@@ -31,7 +32,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .wrap{width:min(1240px,100%);margin-inline:auto;padding-inline:clamp(16px,3.5vw,40px)}
 .band{padding-block:clamp(64px,9vw,120px)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:700;cursor:pointer;text-decoration:none;transition:transform .2s var(--ease)}
-.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.acc{background:var(--acc);color:var(--cink)}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.acc{background:var(--acc);color:var(--acci)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -47,7 +48,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .nav nav{display:flex;gap:22px}.nav nav a{text-decoration:none;font-weight:500}
 .cartbtn{position:relative;width:48px;height:48px;border-radius:50%;border:0;background:var(--soft);cursor:pointer;display:grid;place-items:center}
 .cartbtn svg{width:22px;height:22px}
-.cartbtn i{position:absolute;top:-2px;right:-2px;min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:var(--cink);font:700 12px/22px var(--sans);font-style:normal;text-align:center;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.cartbtn i{position:absolute;top:-2px;right:-2px;min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:var(--acci);font:700 12px/22px var(--sans);font-style:normal;text-align:center;transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
 .cartbtn i.on{transform:scale(1)}
 @media(max-width:820px){.nav nav{display:none}.nav .book{display:none}}
 </style>
@@ -146,7 +147,7 @@ button,input,select,textarea{font:inherit;color:inherit}
  <div class="stage"><div id="buildPlate"></div><p class="sum" id="sum"></p></div>
  <div class="opts">
   <h2>Build your <span class="it">bowl</span></h2>
-  <p class="lead">Every choice shows up on the plate. Pick it up in 15 minutes, or eat it here with a glass of something.</p>
+  <p class="lead">Your sauce and extras show up on the plate. Pick it up in 15 minutes, or eat it here with a glass of something.</p>
   <div class="grp"><h3>Sauce <small id="sauceNote"></small></h3><div class="seg" id="segSauce"></div></div>
   <div class="grp"><h3>Shape</h3><div class="seg" id="segShape"></div></div>
   <div class="grp"><h3>Size</h3><div class="seg" id="segSize"></div></div>
@@ -193,7 +194,7 @@ button,input,select,textarea{font:inherit;color:inherit}
  <div>
   <h2>Rolled at <span class="it">seven</span></h2>
   <p style="margin-top:24px">Fiore is a twelve-seat pasta bar on East Passyunk. Every morning we roll the day’s pasta by hand, cook the sauces low and slow, and open the doors at 11:30. When the dough runs out, we close the kitchen.</p>
-  <div class="facts"><div><b>5</b>sauces, every day</div><div><b>12</b>seats at the bar</div><div><b>15′</b>pickup, any bowl</div></div>
+  <div class="facts"><div><b>6</b>sauces on the menu</div><div><b>12</b>seats at the bar</div><div><b>15′</b>pickup, any bowl</div></div>
  </div>
  <div class="ph3d" style="justify-self:center"><div class="card3d"><img src="img/photo-bowl.webp" alt="A bowl of spaghetti in tomato sauce with parsley" width="620" height="1100" loading="lazy"></div></div>
 </div></section>
@@ -261,7 +262,7 @@ footer .logo{color:var(--bg);font-size:52px}
 <style>
 .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--bg);border-radius:999px;padding:8px 8px 8px 22px;box-shadow:0 20px 40px -14px rgba(0,0,0,.5)}
 .mbar b{font-family:var(--disp);font-size:24px;font-weight:800;margin-left:auto}
-.mbar .btn{background:var(--acc);color:var(--cink);min-height:44px}
+.mbar .btn{background:var(--acc);color:var(--acci);min-height:44px}
 @media(min-width:821px){.mbar{display:none}body{padding-bottom:0}}
 .drawer{position:fixed;inset:0;z-index:50;display:none}
 .drawer.open{display:block}
@@ -272,7 +273,7 @@ footer .logo{color:var(--bg);font-size:52px}
 .li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid color-mix(in srgb,var(--cink) 16%,transparent)}
 .li small{opacity:.7}.li button{grid-column:2;justify-self:end;border:0;background:none;color:var(--cink);text-decoration:underline;cursor:pointer;font-size:14px;padding:4px 0}
 .x{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;border:0;background:color-mix(in srgb,var(--cink) 10%,transparent);color:var(--cink);font-size:22px;cursor:pointer}
-.toast{position:fixed;left:50%;bottom:96px;z-index:60;transform:translate(-50%,30px);opacity:0;background:var(--acc);color:var(--cink);font-weight:700;padding:12px 22px;border-radius:999px;transition:.4s var(--ease);pointer-events:none}
+.toast{position:fixed;left:50%;bottom:96px;z-index:60;transform:translate(-50%,30px);opacity:0;background:var(--acc);color:var(--acci);font-weight:700;padding:12px 22px;border-radius:999px;transition:.4s var(--ease);pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 </style>
 <div class="mbar"><span id="mSum">Pomodoro bowl</span><b id="mTot">$18</b><a class="btn" href="#build" id="mAdd">Build</a></div>
@@ -291,10 +292,10 @@ footer .logo{color:var(--bg);font-size:52px}
 <script>
 {
 const SAUCES={
- pomodoro:{n:'Pomodoro',t:'Slow San Marzano tomatoes, basil, good olive oil.',p:18,bg:'#B32D1A',soft:'#9A2414',ink:'#FFF3E6',acc:'#F6C453',card:'#FFF3E6',cink:'#3A120A',sauce:'#C9361F',g:['basil','parm']},
- pesto:{n:'Pesto',t:'Basil, pine nuts and pecorino. Pounded, never blended.',p:19,bg:'#2E5631',soft:'#25482A',ink:'#F4F1E1',acc:'#E9C46A',card:'#F4F1E1',cink:'#1E3320',sauce:'#5A9440',g:['basil','pine']},
- alfredo:{n:'Alfredo',t:'Butter, parmigiano and cream, with grilled chicken on top.',p:22,bg:'#E9DCC3',soft:'#DECDAA',ink:'#3B2614',acc:'#B5532E',card:'#FFF9EE',cink:'#3B2614',sauce:'#F1E6CC',g:[]},
- carbonara:{n:'Carbonara',t:'Egg yolk, pecorino, crispy guanciale, lots of pepper.',p:21,bg:'#F2C14E',soft:'#E6AF35',ink:'#2A1709',acc:'#B32D1A',card:'#FFF8E6',cink:'#2A1709',sauce:'#F6D98A',g:['pepper','guanciale']},
+ pomodoro:{n:'Pomodoro',t:'Slow San Marzano tomatoes, basil, good olive oil.',p:18,bg:'#B32D1A',soft:'#9A2414',ink:'#FFF3E6',acc:'#F6C453',card:'#FFF3E6',cink:'#3A120A',acci:'#3A120A',sauce:'#C9361F',g:['basil','parm']},
+ pesto:{n:'Pesto',t:'Basil, pine nuts and pecorino. Pounded, never blended.',p:19,bg:'#2E5631',soft:'#25482A',ink:'#F4F1E1',acc:'#E9C46A',card:'#F4F1E1',cink:'#1E3320',acci:'#1E3320',sauce:'#5A9440',g:['basil','pine']},
+ alfredo:{n:'Alfredo',t:'Butter, parmigiano and cream, with grilled chicken on top.',p:22,bg:'#E9DCC3',soft:'#DECDAA',ink:'#3B2614',acc:'#B5532E',card:'#FFF9EE',cink:'#3B2614',acci:'#FFF9EE',sauce:'#F1E6CC',g:[]},
+ carbonara:{n:'Carbonara',t:'Egg yolk, pecorino, crispy guanciale, lots of pepper.',p:21,bg:'#F2C14E',soft:'#E6AF35',ink:'#2A1709',acc:'#B32D1A',card:'#FFF8E6',cink:'#2A1709',acci:'#FFF8E6',sauce:'#F6D98A',g:['pepper','guanciale']},
 };
 const SHAPES={spaghetti:'Spaghetti',rigatoni:'Rigatoni',pappardelle:'Pappardelle',gnocchi:'Gnocchi'};
 const SIZES={regular:['Regular',0],large:['Large',6]};
@@ -320,7 +321,7 @@ function setDish(k,first){const d=$('dish'),old=[...d.children],n=document.creat
 const money=n=>'$'+n;
 function unit(){return SAUCES[S.sauce].p+SIZES[S.size][1]+Object.keys(S.ex).filter(k=>S.ex[k]).reduce((a,k)=>a+EXTRAS[k][1],0)}
 function summary(){const ex=Object.keys(S.ex).filter(k=>S.ex[k]).map(k=>EXTRAS[k][0].toLowerCase());return `${SIZES[S.size][0]} ${SAUCES[S.sauce].n.toLowerCase()} ${SHAPES[S.shape].toLowerCase()}${ex.length?', '+ex.join(', '):''}`}
-function theme(splash){const c=SAUCES[S.sauce],r=document.documentElement.style;for(const k of['bg','soft','ink','acc','card','cink'])r.setProperty('--'+k,c[k]);
+function theme(splash){const c=SAUCES[S.sauce],r=document.documentElement.style;for(const k of['bg','soft','ink','acc','card','cink','acci'])r.setProperty('--'+k,c[k]);
  if(!splash||matchMedia('(prefers-reduced-motion:reduce)').matches){r.setProperty('--page',c.bg)}else{const sp=$('splash'),{x,y}=splash,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));sp.style.background=c.bg;
   sp.getAnimations().forEach(a=>a.cancel());sp.animate([{clipPath:`circle(0px at ${x}px ${y}px)`},{clipPath:`circle(${R}px at ${x}px ${y}px)`}],{duration:750,easing:'cubic-bezier(.65,0,.35,1)'}).finished.then(()=>{if(S.sauce&&SAUCES[S.sauce].bg==c.bg)r.setProperty('--page',c.bg)}).catch(()=>{})}document.querySelector('meta[name=theme-color]')?.setAttribute('content',c.bg)}
 function draw(pop){const c=SAUCES[S.sauce];
